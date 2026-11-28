@@ -276,6 +276,8 @@
     "veiled": "未补全"
   },
   "archive": {
+    "viewArtwork": "查看原画",
+    "backToDossier": "返回档案",
     "canAnalyze": "可分析",
     "canFill": "可填写",
     "analyzed": "已分析",

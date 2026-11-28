@@ -237,9 +237,15 @@ export function correctCell(card: CardDef): { row: number; col: number } {
   return { row: card.row, col: col >= 0 ? col : 0 };
 }
 
+export function slotLabel(slot: string): string {
+  const match = /^NPC([1-9])$/.exec(slot);
+  if (GAME_ID !== 'slr' || getLocale() !== 'zh-CN' || !match) return slot;
+  return '人物' + '一二三四五六七八九'[Number(match[1]) - 1];
+}
+
 /** 去除内联标记后的纯文本（用于摘要） */
 export function plainText(text: string): string {
-  return text.replace(/\{\{e_[a-z0-9_]+\|([^}]*)\}\}/g, '$1').replace(/\[\[(NPC\d)\]\]/g, '$1');
+  return text.replace(/\{\{e_[a-z0-9_]+\|([^}]*)\}\}/g, '$1').replace(/\[\[(NPC\d)\]\]/g, (_, slot: string) => slotLabel(slot));
 }
 
 /** 卷名：约定取 levelIntro 首段旁白（如「第一卷 · 弃家求道」） */

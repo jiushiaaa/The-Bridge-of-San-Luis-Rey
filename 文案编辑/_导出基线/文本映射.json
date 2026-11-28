@@ -24647,6 +24647,38 @@
     "chunk": "11_界面与系统提示"
   },
   {
+    "id": "zh.ui.archive.viewArtwork",
+    "label": "界面·档案",
+    "category": "ui",
+    "source_file": "engine/frontend/src/i18n/ui/zh-CN.json",
+    "pointer": "/archive/viewArtwork",
+    "line": null,
+    "selector": {
+      "key": "archive.viewArtwork"
+    },
+    "raw": "查看原画",
+    "display": "查看原画",
+    "tokens": {},
+    "sha256": "66f814fb5a4de659347627fc77bac28233dfe632c75d49bba6066149dcf929f5",
+    "chunk": "11_界面与系统提示"
+  },
+  {
+    "id": "zh.ui.archive.backToDossier",
+    "label": "界面·档案",
+    "category": "ui",
+    "source_file": "engine/frontend/src/i18n/ui/zh-CN.json",
+    "pointer": "/archive/backToDossier",
+    "line": null,
+    "selector": {
+      "key": "archive.backToDossier"
+    },
+    "raw": "返回档案",
+    "display": "返回档案",
+    "tokens": {},
+    "sha256": "1d98c9de027d5a1e604dac7c813a70f1c66f082cede63c2a6aa66ad15d9eaa34",
+    "chunk": "11_界面与系统提示"
+  },
+  {
     "id": "zh.ui.archive.canAnalyze",
     "label": "界面·档案",
     "category": "ui",
