@@ -12,4 +12,4 @@
 
 Noto Serif SC、Noto Sans SC、Inter 沿用上游字体，文件及随附 OFL 位于 `engine/frontend/src/style-lab/fonts/`。React、Vite、Three.js、uisfx 等依赖的许可在各包内保留。
 
-本仓库没有替上游工程或小说译文重新授予 MIT 等宽泛许可。引用、改编出处和已有许可说明须保留；后续复用条件由项目作者确认。早期独立版本的说明保存在 `docs/history/`。
+本仓库没有替上游工程或小说译文重新授予 MIT 等宽泛许可。引用、改编出处和已有许可说明须保留；后续复用条件由项目作者确认。早期独立版本的说明可在历史提交 `1671d16` 的 `docs/history/` 查阅。
