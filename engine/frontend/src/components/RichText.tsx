@@ -1,7 +1,7 @@
 // 富文本渲染：{{e_x|名}} -> 可点词条 chip；[[NPCn]] -> 占位章/草稿名/真名
 import { t } from '../i18n';
 import type { ReactNode } from 'react';
-import { cardDef, data, entryDef, slotTintClass, SLOT_TINT_COLORS, slotTintIndex } from '../game/data';
+import { cardDef, data, entryDef, slotLabel, slotTintClass, SLOT_TINT_COLORS, slotTintIndex } from '../game/data';
 import { clickEntry } from '../game/logic';
 import { flyDotTo } from '../game/fly';
 import { useFxActive, useGame, useUi } from '../game/store';
@@ -38,7 +38,7 @@ function EntryChip({ id, label, cardId }: { id: string; label: string; cardId?: 
         }}
       >
         <span className="npc-ico chip-ico">
-          <Avatar entryId={id} fill />
+          <Avatar entryId={id} name={label} fill />
         </span>
         <span className="chip-text">
           {label}
@@ -100,7 +100,7 @@ export default function RichText({ text, cardId }: { text: string; cardId?: stri
             <span className="npc-ico">
               <Avatar entryId={entryId} fill />
             </span>
-            <span className="npc-label">{entryDef(entryId)?.name ?? slot}</span>
+            <span className="npc-label">{entryDef(entryId)?.name ?? slotLabel(slot)}</span>
           </span>,
         );
       } else {
@@ -117,7 +117,7 @@ export default function RichText({ text, cardId }: { text: string; cardId?: stri
                 tintClass={tint || undefined}
               />
             </span>
-            <span className="npc-label">{slot}</span>
+            <span className="npc-label">{slotLabel(slot)}</span>
           </span>,
         );
       }

@@ -1,0 +1,301 @@
+/* The play surface shares one stock and two printing inks across the four tabs. */
+html[data-game='slr'] .app {
+  --paper: #f7efdf;
+  --card: #fff9ed;
+  --ink: #27334b;
+  --ink-80: #30394b;
+  --ink-60: #615648;
+  --ink-30: #93846f;
+  --leather: #35405a;
+  --cinnabar: #822f34;
+  --gold: #916b3e;
+  --gold-soft: #efe2c9;
+  --line: #c5ad8d;
+  --stock: url('./assets/ticket-stock.jpg');
+  --engraving: url('./assets/ticket-bridge.webp');
+  --rule: url('./assets/ticket-rule.png');
+  --serif: 'Noto Serif SC', 'Songti SC', Georgia, serif;
+  --stock-shadow: 0 2px 5px rgb(78 49 24 / 13%);
+  color: var(--ink);
+  background: #ddcdb5 var(--stock);
+  background-blend-mode: multiply;
+
+  & :is(.pane, .tabs, .phone-hud, .pane-head, .blank-sheet, .blank-bar, .tl-board) {
+    background: var(--card) var(--stock);
+    border-color: var(--line);
+  }
+  & .pane {
+    border: 3px double #b59873;
+    border-radius: 9px;
+    box-shadow: var(--stock-shadow);
+  }
+  & :is(.tabs:not(.tabs-bottom), .pane-head, .chat-head) { border-bottom: 3px double var(--line); }
+  & :is(.tabs-brand, .tab, .chat-title, .pane-tab, .entry-group-title, .blank-btn,
+        .blank-sheet-title, .entry-name, .arc-list-kicker, .arc-group-title, .arc-item,
+        .arc-dossier-kicker, .arc-page-head, .arc-type, .arc-lock-count, .story-toc-item,
+        .tl-pool-title, .tl-row-label, .btn) { font-family: var(--serif); }
+  & :is(.tabs-brand, .tab:not(.active), .chat-title, .entry-name, .arc-name) { color: var(--ink); }
+  & .tab:not(.active):hover { background-color: #ecdfca; }
+  & .tab-sub { color: #6c6054; }
+  & .tab.active .tab-sub { color: #ffecd7; }
+  & .gsl-tab-pill, & .tabs:not(.has-pill) .tab.active {
+    background: #813438;
+    color: #fff6dd;
+    border: 1px solid #622a31;
+    border-radius: 5px;
+    box-shadow: inset 0 0 0 2px #813438, inset 0 0 0 3px #cba58c, var(--stock-shadow);
+  }
+  & .badge { background-color: var(--cinnabar); color: #fff8ef; }
+  & .tab.active .badge { background: #ffe5cb; color: #693035; }
+  & :is(.vital-panel, .tabs-vitals, .pane-view-switch) { background-color: #f8eddc; border-color: var(--line); }
+  & .pane-view-btn.is-on { background: var(--leather); color: var(--card); }
+  & .pane-tab.active { background: transparent; color: var(--ink); }
+  & :is(.arc-list, .card-list, .story-toc) {
+    background: var(--engraving) center bottom / min(100%, 285px) auto no-repeat,
+                var(--stock) repeat var(--paper);
+    border-color: #bda383;
+  }
+  & .card-list .pane-body { gap: 9px; }
+  & .card-item {
+    padding: 13px 14px 13px 27px;
+    border-radius: 6px;
+    background: var(--stock) #fbf5e9;
+    box-shadow: var(--stock-shadow);
+    color: var(--ink);
+  }
+  & .card-item::before {
+    inset: 7px auto 7px 13px;
+    width: 0;
+    background: none;
+    border-left: 1px dashed #a48b66;
+  }
+  /* Nine-sliced from the approved ticket edge; the centre stays live text. */
+  & .card-item::after {
+    inset: 0;
+    width: auto;
+    height: auto;
+    background: none;
+    border: 8px solid transparent;
+    border-image: var(--rule) 14 / 8px round;
+    opacity: .66;
+    filter: grayscale(1) sepia(.6);
+    mix-blend-mode: multiply;
+  }
+  & .card-item:hover { transform: translateY(-1px); box-shadow: 0 3px 8px #62432338; }
+  & .card-item.active {
+    background-color: #f6e2d6;
+    background-blend-mode: multiply;
+    box-shadow: 0 2px 6px #83363938;
+  }
+  & .card-item.active::after { opacity: 1; filter: none; }
+  & .card-item.active::before { border-color: var(--cinnabar); }
+  & .card-desc { color: var(--ink); }
+  & .form-tag {
+    font-family: var(--serif);
+    background: #faf2df;
+    color: var(--leather);
+    border: 1px solid #9d896e;
+    border-radius: 3px;
+  }
+  & .form-scene, & .card-item.active .form-tag { color: #842f34; border-color: #aa7868; }
+  & .slr-card:not(.has-cg), & .chat-empty { background: var(--card) var(--stock); }
+  & .chat-head { background: var(--stock) var(--card); }
+  & .slr-card :is(.msg-narr, .bubble) { font-family: var(--serif); color: var(--ink); }
+  & .slr-card .msg-narr { font-size: 16px; line-height: 1.9; }
+  & .slr-card:not(.has-cg) .bubble { background: #fff9edc9; border-color: var(--line); }
+  & .slr-card:not(.has-cg) .bubble.mono { background: #ede2d0b8; }
+  & .entry-chip:not(.slot-hl) { border-radius: 3px; }
+  & .blank-bar { border-top: 3px double var(--line); }
+  & :is(.blank-btn, .blank-hint, .blank-sheet-head .btn) {
+    border-radius: 5px;
+    border-color: #a98e68;
+    background-color: #fbf2df;
+    color: var(--ink);
+  }
+  & .blank-btn:is(.sheet-open, .slot-hl, .filled) { border-color: var(--cinnabar); background-color: #f6e3d9; }
+  & .blank-btn.locked { border-color: #668369; background-color: #e7ecdc; }
+  & .blank-verify {
+    background: #303c59;
+    border: 3px double #c9b392;
+    border-radius: 5px;
+    color: #fff4da;
+    box-shadow: var(--stock-shadow);
+  }
+  & .blank-verify:disabled { opacity: .62; }
+  & .blank-sheet-head { border-bottom: 1px dashed var(--line); }
+  & .blank-sheet-person.picker-card {
+    border: 1px solid #ac906b;
+    border-radius: 5px;
+    padding: 4px;
+    background: var(--stock) var(--card);
+    box-shadow: var(--stock-shadow);
+  }
+  & .blank-sheet-person .blank-sheet-avatar { border-radius: 2px; }
+  & .blank-sheet-person .picker-card-name { padding: 5px 0 1px; font-family: var(--serif); color: var(--ink); }
+  & .slr-card .slot-tint-0:is(.avatar-fill, .avatar) { filter: sepia(.85) saturate(.72) brightness(.88); }
+  & .slr-card :is(.npc-unknown, .npc-known, .npc-draft, .blank-btn).slot-hl {
+    color: #6d2f35;
+    border: 1px solid #9a5151;
+    background: #f5e3d2;
+    outline: 1px solid #c8997e;
+    box-shadow: 0 1px 5px #8541382e;
+    animation: ticket-slot-focus 1.9s ease-in-out infinite;
+  }
+  & .slr-card .slot-hl :is(.avatar, .avatar-fill)[class*='slot-tint'] { filter: sepia(.95) saturate(.85); }
+  & .blank-sheet-card:hover { outline: 1px solid var(--cinnabar); outline-offset: -1px; }
+  & .entry-group-title { border-color: var(--line); }
+  & .entry-pin { display: none; }
+  & .entry-card:not(.has-bg) {
+    background: var(--stock) var(--card);
+    border: 1px solid #b29470;
+    border-radius: 7px;
+    box-shadow: inset 0 0 0 2px #fcf4e7, inset 0 0 0 3px #d7c3aa, var(--stock-shadow);
+  }
+  & .entry-card:not(.has-bg) :is(.entry-desc, .entry-search) { font-family: var(--serif); }
+  & .entry-card:not(.has-bg) .entry-search { border-color: #a18669; background: #fff8e9; color: var(--ink); }
+  & .entry-card:not(.has-bg) .entry-card-top :is(.avatar, .avatar-fill) {
+    border: 1px solid #9d7850; border-radius: 50%;
+  }
+  & .entry-card.has-bg .entry-name { color: #fff8eb; }
+  & .arc-item.active, & .story-toc-item.is-on {
+    background: #f5e4d5;
+    color: #742f35;
+    border-color: #a86a64;
+    box-shadow: inset 0 0 0 1px #e7c5ae;
+  }
+  & .arc-detail:not(.is-place), & .notes-story.story-gallery { background: var(--paper) var(--stock); }
+  & .arc-detail.is-person { isolation: isolate; }
+  & .dossier-vignette {
+    position: absolute;
+    right: 1.2%; bottom: 1%;
+    width: min(54%, 575px); height: 45%;
+    object-fit: contain; object-position: right bottom;
+    mix-blend-mode: multiply;
+    opacity: .38;
+    pointer-events: none;
+  }
+  & .arc-detail[data-archive-entry='e_maria'] {
+    background: url('./assets/ticket-maria.webp') right bottom / min(56%, 630px) auto no-repeat,
+                var(--stock) var(--paper);
+  }
+  & .arc-detail:not(.is-place) .arc-dossier {
+    border: 3px double #bf9f7a;
+    border-radius: 0 8px 8px 8px;
+    background: rgb(255 248 231 / 23%);
+    box-shadow: var(--stock-shadow);
+  }
+  & .arc-detail:not(.is-place) .arc-dossier-tab {
+    color: var(--ink);
+    background: var(--stock) var(--card);
+    border-color: #b69070;
+    box-shadow: inset 0 2px 0 #e2cbb2;
+  }
+  & .arc-dossier-kicker { color: var(--cinnabar); }
+  & .arc-hero-frame {
+    background: var(--stock) var(--card);
+    border: 4px double #9c7957;
+    border-radius: 7px;
+    box-shadow: var(--stock-shadow);
+  }
+  & .arc-dossier .arc-desc { border: 1px solid #ad8d70; border-radius: 4px; padding: 9px 11px; background: #fff6e3cc; }
+  & .arc-detail:not(.is-place) .arc-page {
+    background: rgb(255 250 238 / 69%);
+    border-color: #b59c7a;
+    box-shadow: var(--stock-shadow);
+  }
+  & .arc-detail:not(.is-place) .arc-lock-dots { gap: 4px; max-width: 100%; }
+  & .arc-detail:not(.is-place) .arc-lock-dot { width: 10px; height: 10px; }
+  & .arc-detail:not(.is-place) .arc-lock-btn:disabled { background: #e9dece; color: #716657; opacity: 1; }
+  & :is(.tl-left, .tl-right, .tl-center) { background: var(--stock) var(--paper); }
+  & .gate-panel { border-color: var(--line); background: #fff8e9; box-shadow: var(--stock-shadow); }
+  & :is(.tl-board, .tl-pool-item) { border-color: #baa080; }
+  & :is(.tl-chip, .tl-pool-item) { border-radius: 5px; }
+}
+
+@media (min-width: 701px) {
+  html[data-game='slr'] .app .bgm-mini:not(.is-new) { border-color: #b79a74; background-color: #f3e7cf; }
+}
+
+@keyframes ticket-slot-focus {
+  50% { box-shadow: 0 0 0 2px rgb(151 78 64 / 25%); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html[data-game='slr'] .app .slr-card :is(.npc-unknown, .npc-known, .npc-draft, .blank-btn).slot-hl { animation: none; }
+  html[data-game='slr'] .app .card-item:hover { transform: none; }
+}
+
+html[data-game='slr']:not([data-layout='phone']) .app .arc-detail.is-person .arc-dossier {
+  min-height: calc(100% - 4px);
+}
+
+html[data-game='slr'][data-layout='phone'] .app .slr-card .chat-body {
+  padding: 15px 16px 24px;
+  --speaker-col-w: 42px;
+  --speaker-gap: 6px;
+}
+html[data-game='slr'][data-layout='phone'] .app .slr-card .msg-narr {
+  margin-inline: 0;
+}
+html[data-game='slr'][data-layout='phone'] .app .slr-card .msg-row {
+  padding-right: 0;
+}
+
+/* A solved single-speaker recollection reads as one illustrated leaf. */
+html[data-game='slr'] .app .slr-folio .chat-body {
+  background: var(--card) var(--stock);
+  padding: clamp(12px, 2vw, 28px);
+}
+.folio-page {
+  max-width: 66ch;
+  margin: 0 auto;
+  font-family: var(--serif);
+  color: var(--ink);
+}
+.folio-plate {
+  display: block;
+  width: auto;
+  max-width: 100%;
+  max-height: 31vh;
+  margin: 0 auto 16px;
+  border: 3px double #b39975;
+  border-radius: 3px;
+}
+.folio-byline {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  padding-bottom: 8px;
+  border-bottom: 1px solid var(--line);
+  color: var(--cinnabar);
+  font-weight: 700;
+}
+.folio-paragraph {
+  margin: .8em 0;
+  line-height: 1.9;
+  font-size: 16px;
+  text-indent: 2em;
+}
+.folio-paragraph :is(.entry-chip, .npc-label, .npc-ico) { text-indent: 0; }
+html[data-game='slr'] .app .cg-cover {
+  background-color: var(--paper);
+  background-size: cover, 128px 128px;
+  background-repeat: no-repeat, repeat;
+}
+@media (orientation: portrait) {
+  html[data-game='slr'][data-layout='phone'] .app .cg-cover {
+    background-size: contain, 128px 128px;
+    background-position: center;
+  }
+}
+
+/* On a narrow sheet the action plate follows the text, keeping hands and props visible. */
+html[data-game='slr'][data-layout='phone'] .app .arc-dossier:has(.dossier-vignette) {
+  display: flex;
+  flex-direction: column;
+}
+html[data-game='slr'][data-layout='phone'] .app .dossier-vignette {
+  position: static; order: 1; align-self: flex-end;
+  width: min(85%, 330px); height: auto;
+  margin: 0 8px 6px;
+}

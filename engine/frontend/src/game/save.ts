@@ -1,4 +1,5 @@
-// localStorage 存档读写：键按游戏分（xdd_save_v1 / bad_save_v1），校验 storyId 与 version
+import { bookStorage } from './bookStorage';
+// bookStorage 存档读写：键按游戏分（xdd_save_v1 / bad_save_v1），校验 storyId 与 version
 import { data } from './data';
 import type { GameState } from './types';
 
@@ -6,7 +7,7 @@ const KEY = `${data.meta.id}_save_v1`;
 
 export function saveGame(s: GameState): void {
   try {
-    localStorage.setItem(KEY, JSON.stringify(s));
+    bookStorage.setItem(KEY, JSON.stringify(s));
   } catch {
     // 存储不可用时静默失败（不影响游玩）
   }
@@ -14,7 +15,7 @@ export function saveGame(s: GameState): void {
 
 export function loadGame(): GameState | null {
   try {
-    const raw = localStorage.getItem(KEY);
+    const raw = bookStorage.getItem(KEY);
     if (!raw) return null;
     const s = JSON.parse(raw) as GameState;
     if (s.storyId !== data.meta.id || s.version !== data.meta.version) return null;
@@ -36,7 +37,7 @@ export function hasSave(): boolean {
 
 export function clearSave(): void {
   try {
-    localStorage.removeItem(KEY);
+    bookStorage.removeItem(KEY);
   } catch {
     // 同上
   }

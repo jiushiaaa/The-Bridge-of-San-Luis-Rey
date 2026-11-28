@@ -562,5 +562,28 @@
     "ja": "場面",
     "ko": "장면",
     "hi": "दृश्य"
+  },
+  "cardLabels": {
+    "c2_03": {
+      "e_archbishop": {
+        "zh-CN": "大主教",
+        "en": "Archbishop"
+      }
+    },
+    "c3_03": {
+      "e_theatre": {
+        "en": "theatre"
+      }
+    },
+    "c3_14": {
+      "e_villa": {
+        "en": "villa"
+      }
+    },
+    "c3_20": {
+      "e_villa": {
+        "en": "villa"
+      }
+    }
   }
 }

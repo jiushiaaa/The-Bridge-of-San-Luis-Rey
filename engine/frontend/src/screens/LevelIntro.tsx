@@ -4,7 +4,7 @@
 // 打字未完时点击＝立刻显全。
 import { useEffect, useRef, useState } from 'react';
 import { isLatinLocale, t, useLocale } from '../i18n';
-import { assetUrl, data, introPageCount, isChapterTitle, levelQuestion, plainText } from '../game/data';
+import { assetUrl, data, GAME_ID, introPageCount, isChapterTitle, levelQuestion, plainText } from '../game/data';
 import { advanceIntro } from '../game/logic';
 import { useGame } from '../game/store';
 import type { FrameSeg } from '../game/types';
@@ -97,7 +97,7 @@ export default function LevelIntro({ level, replaying }: { level: number; replay
   const btnLabel = onTitle ? t('intro.open') : last ? (replaying ? t('intro.back') : t('intro.enter')) : t('intro.continue');
 
   return (
-    <div className={`lv-intro${reduce ? ' is-reduced' : ''}`} onClick={advance}>
+    <div className={`lv-intro${GAME_ID === 'slr' ? ' slr-intro' : ''}${reduce ? ' is-reduced' : ''}`} onClick={advance}>
       {/* 竖屏才显示：同一张图放大模糊铺满整屏，给上方那条清晰画带兜底。
           竖屏放不下整幅插画，画带以外若留纯黑会像半截截图 */}
       <img
@@ -136,11 +136,13 @@ export default function LevelIntro({ level, replaying }: { level: number; replay
         </p>
       )}
 
-      <div className="lv-intro-dots" aria-hidden="true">
-        {Array.from({ length: pages }, (_, i) => (
-          <i key={i} className={`lv-intro-dot${i === idx ? ' on' : ''}${i < idx ? ' past' : ''}`} />
-        ))}
-      </div>
+      {GAME_ID !== 'slr' && (
+        <div className="lv-intro-dots" aria-hidden="true">
+          {Array.from({ length: pages }, (_, i) => (
+            <i key={i} className={`lv-intro-dot${i === idx ? ' on' : ''}${i < idx ? ' past' : ''}`} />
+          ))}
+        </div>
+      )}
 
       <div className="lv-intro-foot" onClick={(e) => e.stopPropagation()}>
         <CopyEditButton conf={{ kind: 'frame', target: 'intro', level }} />

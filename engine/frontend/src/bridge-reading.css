@@ -1,8 +1,178 @@
-/* Keep every subject in the wide illustration during the phone CG reveal.
-   The inherited unlock timing, replay control and text transition are retained. */
-html[data-layout='phone'] .slr-card .cg-cover {
-  background-color: #252a25;
-  background-size: contain;
-  background-repeat: no-repeat;
-  background-position: center;
+.slr-intro .lv-intro-btn,
+.slr-intro .lv-intro-speaker {
+  color: #fff4df;
+  border: 1px solid rgba(255, 241, 207, .27);
+  border-radius: 999px;
+  background: linear-gradient(135deg, rgba(115, 106, 85, .38), rgba(43, 42, 36, .44));
+  -webkit-backdrop-filter: blur(14px);
+  backdrop-filter: blur(14px);
+  box-shadow: inset 0 1px rgba(255, 251, 235, .12), 0 3px 14px rgba(16, 14, 11, .12);
+}
+.slr-intro .lv-intro-btn { min-height: 44px; }
+.slr-intro .lv-intro-btn:hover { background-color: rgba(246, 228, 189, .14); }
+.slr-intro .lv-intro-btn:focus-visible { outline: 2px solid #fff4df; outline-offset: 3px; }
+.slr-intro .lv-intro-speaker {
+  padding: .12em .78em;
+  line-height: 1.55;
+  font-size: .73em;
+  letter-spacing: .08em;
+}
+html:not([data-layout='phone']) .slr-intro .lv-intro-line {
+  top: auto;
+  bottom: clamp(72px, 10vh, 108px);
+  width: min(800px, 78%);
+  max-height: calc(90% - 80px);
+  overflow-y: auto;
+  line-height: 1.85;
+}
+html[data-layout='phone'] .slr-intro .lv-intro-line { margin-top: auto; }
+html[data-layout='phone'] .slr-intro .lv-intro-foot { margin-top: auto; justify-content: flex-end; }
+html[data-layout='phone'] .slr-intro .lv-intro-line + .lv-intro-foot { margin-top: 0; }
+html[data-layout='phone'] .slr-intro .lv-intro-btn { flex: 0 0 auto; }
+
+/* 故事正文与原画各占一栏，保留画布边缘。 */
+.slr-story .recap-article { --story-fade: 0px; }
+.slr-story .recap-article::before { content: none; }
+.slr-story .recap-stage {
+  height: auto;
+  aspect-ratio: 3 / 2;
+  background: transparent;
+}
+.slr-story.story-gallery .recap-shot {
+  object-fit: contain;
+  max-height: none;
+  animation: none;
+}
+@media (min-width: 961px) {
+  .slr-story .recap-pane { align-self: center; }
+  .slr-story .recap-stage { max-height: var(--story-art-h); }
+}
+
+/* 地点档案：整张画布固定在可见区域，长档案可以在卡片内滚动。 */
+.slr-place {
+  width: 100%;
+  height: 100%;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  grid-template-rows: auto minmax(0, 1fr);
+  gap: 10px;
+  padding: clamp(10px, 2vw, 24px);
+  overflow: hidden;
+  background: #e4d8c7;
+}
+.slr-place .arc-place-bg { object-fit: cover; }
+.slr-place::after { content: none; }
+.slr-place .arc-place-panel,
+.slr-place .slr-art-toggle {
+  color: #fff7e9;
+  border: 1px solid rgba(255, 244, 220, .35);
+  background: rgba(32, 31, 26, .66);
+  backdrop-filter: blur(3px);
+  -webkit-backdrop-filter: blur(3px);
+  box-shadow: 0 4px 18px rgba(24, 19, 14, .16);
+}
+.slr-place .arc-place-panel {
+  --ink: #fff7e9;
+  --ink-60: #f5ead8;
+  --ink-30: #decfb9;
+  --leather: #f2ddb7;
+  --line: rgba(255, 244, 220, .32);
+  align-self: end;
+  max-height: 100%;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  border-radius: 16px;
+}
+.slr-place .slr-art-toggle {
+  z-index: 1;
+  justify-self: end;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+  min-height: 44px;
+  border-radius: 999px;
+  padding: 0 16px;
+  cursor: pointer;
+}
+.slr-place .slr-art-toggle:focus-visible { outline: 2px solid #fff; outline-offset: 2px; }
+.slr-place .arc-page {
+  border-color: var(--line);
+  background: rgba(30, 27, 22, .18);
+}
+.slr-place .arc-lock-btn:disabled {
+  background: rgba(255, 248, 228, .08);
+  color: var(--ink-30);
+  opacity: 1;
+}
+.slr-place .arc-field .blank-btn,
+.slr-place .arc-check-row .btn {
+  --ink: #292820;
+  --leather: #493f30;
+  --ink-60: #51493d;
+  --line: #c8bcab;
+}
+@media (max-width: 700px) {
+  .slr-place .arc-place-panel { padding: 12px 14px; }
+  .slr-place .arc-lock-btn { min-width: min(100%, 180px); }
+}
+
+/* 档案内其余图文卡沿用浅色玻璃，保持人物、物品和概念各自的版式。 */
+html[data-game='slr'] .arc-detail:not(.is-place) :is(.arc-dossier, .arc-dossier-tab, .arc-page) {
+  background: rgba(250, 247, 239, .55);
+  border-color: rgba(111, 101, 78, .26);
+}
+html[data-game='slr'] .arc-hero-img { object-fit: contain; }
+html[data-game='slr'] .arc-hero-frame:has(.arc-hero-img:not([style*='display: none'])) .seal { visibility: hidden; }
+
+/* 词条库和填空候选复用同一个图卡；所有画面等比呈现。 */
+html[data-game='slr'] .entry-card.has-bg { background: #34332e; }
+html[data-game='slr'] .entry-card.has-bg .entry-bg-img {
+  object-fit: contain;
+  opacity: 1;
+  animation: none;
+}
+html[data-game='slr'] .entry-card.has-bg::after {
+  background: linear-gradient(180deg, rgba(26, 24, 20, .36), rgba(26, 24, 20, .12) 45%, rgba(26, 24, 20, .63));
+}
+html[data-game='slr'] .slr-card .cg-cover { background-size: cover; background-position: center 40%; }
+html[data-game='slr'] .slr-card.has-cg :is(.msg-narr, .bubble, .bubble.mono) {
+  background-color: rgba(250, 245, 234, .76);
+}
+
+.slr-place .arc-title-row { margin-top: 0; }
+.slr-place .arc-lock-ghost { display: none; }
+.slr-place .arc-lock-overlay {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr) auto;
+  gap: 8px 12px;
+  align-items: center;
+}
+.slr-place .arc-lock-glyph svg { width: 19px; height: 19px; }
+.slr-place .arc-lock-sub {
+  grid-column: 2 / -1;
+  max-width: none;
+  text-align: start;
+}
+.slr-place .arc-lock-fam {
+  grid-column: 1 / 3;
+  align-items: flex-start;
+}
+.slr-place .arc-lock-btn {
+  min-width: 0;
+  min-height: 44px;
+  margin: 0;
+  padding: 6px 18px;
+  font-size: 14px;
+  letter-spacing: .12em;
+  text-indent: 0;
+}
+.slr-place .arc-field .blank-btn {
+  color: #fff5df;
+  background: rgba(42, 37, 30, .5);
+  border-color: rgba(255, 244, 220, .48);
+}
+.slr-place .arc-field .blank-btn-text { color: inherit; }
+@media (max-width: 700px) {
+  .slr-place .arc-place-bg { object-position: center 20%; }
 }

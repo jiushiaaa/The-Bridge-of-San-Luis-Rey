@@ -3,7 +3,7 @@
 // 竖版（phone）：顶栏 HUD + 底栏四页签；情节卡/档案主从全屏；词条库底部抽屉
 import { t } from '../i18n';
 import { useEffect } from 'react';
-import { cardsOfLevel, data, gateAfterLevel, levelChapterLabel, maxLevel } from '../game/data';
+import { cardsOfLevel, data, GAME_ID, gateAfterLevel, levelChapterLabel, maxLevel } from '../game/data';
 import { activeCoach } from '../game/coach';
 import { pushMobileLayer, useLayout } from '../game/layout';
 import { analyzeState, cardFillable, closeMobilePane, gateChecklist, isEasy, setTab } from '../game/logic';
@@ -78,7 +78,7 @@ export default function Game() {
     return e.pagesUnlocked.some((i) => !e.pagesDone.includes(i));
   }).length;
   const badges: Record<TabId, number> = { notes: 0, cards: undoneCards, timeline: toPlace + gateTodo, archive: arcTodo };
-  const chapter = levelChapterLabel(s.level);
+  const showChapterInTab = GAME_ID !== 'slr' && !phone;
   const showDetailBack = phone && ui.mobilePane === 'detail' && (s.tab === 'cards' || s.tab === 'archive');
   // 返回按钮指名道姓写清回到哪儿：只写「返回」在全屏详情里看不出退到哪一层
   const backLabel = s.tab === 'archive' ? t('phone.backArchive') : t('phone.backCards');
@@ -86,16 +86,16 @@ export default function Game() {
   const tabButtons = tabs.map((tab) => (
     <button
       key={tab.id}
-      className={`tab${tab.id === 'notes' ? ' tab-chapter' : ''}${s.tab === tab.id ? ' active' : ''}`}
+      className={`tab${tab.id === 'notes' && showChapterInTab ? ' tab-chapter' : ''}${s.tab === tab.id ? ' active' : ''}`}
       data-tab={tab.id}
       title={tab.title}
       onClick={() => setTab(tab.id)}
     >
       {tab.icon ? <Icon name={tab.icon} size={phone ? 18 : 14} /> : null}
-      {tab.id === 'notes' && !phone ? (
+      {tab.id === 'notes' && showChapterInTab ? (
         <span className="tab-stack">
           <span className="tab-label">{tab.label}</span>
-          <span className="tab-sub">{chapter}</span>
+          <span className="tab-sub">{levelChapterLabel(s.level)}</span>
         </span>
       ) : (
         tab.label

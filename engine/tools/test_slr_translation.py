@@ -1,15 +1,16 @@
 """Regression checks for preserving reviewed English during manuscript revisions."""
 import copy
 import unittest
-from slr_translation import plan, load, SOURCE, BASE, PACK, glossary_errors, GLOSSARY
+from slr_translation import plan, load, BASE, PACK, glossary_errors, GLOSSARY
 from i18n_apply_glossary import localize
 from i18n_project import BOOK
 
 
 class TranslationRevisionTests(unittest.TestCase):
     def setUp(self):
-        self.source = load(SOURCE)
         self.base = load(BASE)
+        # Each scenario starts at the reviewed bilingual snapshot.
+        self.source = copy.deepcopy(self.base)
         self.pack = load(PACK)
 
     def test_unchanged_text_and_new_art_keep_all_english(self):
@@ -18,6 +19,9 @@ class TranslationRevisionTests(unittest.TestCase):
         self.assertEqual(builder.todo, [])
         localize(draft, self.source, load(BOOK / 'i18n/glossary.json'), 'en')
         expected = copy.deepcopy(self.pack)
+        # A later cover revision can already be present in the live English pack.
+        for key in ('titleImage', 'titleImagePrompt'):
+            expected['assets'][key] = self.source['assets'][key]
         expected['cards'][0]['cgDark'] = self.source['cards'][0]['cgDark']
         self.assertEqual(draft, expected)
 

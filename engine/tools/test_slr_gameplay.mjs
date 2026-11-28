@@ -18,6 +18,8 @@ const result = await build({
   bundle: true, platform: 'node', format: 'cjs', write: false,
   define: { 'import.meta.env': '{"VITE_ONLY_GAME":"slr"}' },
   plugins: [{ name: 'non-browser-rule-harness', setup(b) {
+    b.onResolve({ filter: /bookStorage$/ }, () => ({ path: 'storage', namespace: 'memory' }));
+    b.onLoad({ filter: /.*/, namespace: 'memory' }, () => ({ contents: 'export const bookStorage=globalThis.localStorage;' }));
     b.onResolve({ filter: /\.json\?raw$/ }, a => ({ path: path.resolve(a.resolveDir, a.path.slice(0, -4)), namespace: 'raw' }));
     b.onLoad({ filter: /.*/, namespace: 'raw' }, async a => ({ contents: await fs.readFile(a.path, 'utf8'), loader: 'text' }));
     b.onResolve({ filter: /^(react|\.\/sfx|\.\/layout)$/ }, a => ({ path: a.path, namespace: 'stub' }));
@@ -53,9 +55,34 @@ function harness(language) {
 }
 
 const serialized = x => JSON.stringify(x);
+// Inspect the same card labels used by the reader, including collected entry chips.
+function checkPuzzleNames(d, language) {
+  const aliases = language === 'zh-CN'
+    ? {e_camila: ['佩里科拉'], e_viceroy: ['安德烈斯'], e_captain: ['阿尔瓦拉多'], e_abbess: ['皮拉尔']}
+    : {e_camila: ['Perichole', 'Périchole'], e_viceroy: ['Andrés'], e_captain: ['Alvarado'], e_abbess: ['Pilar']};
+  for (const card of d.data.cards) {
+    const forbidden = card.blanks.flatMap(b => [b.answer].flat());
+    const visible = [card.title];
+    for (const seg of card.segments) {
+      if (seg.speakerEntry) visible.push(d.cardSpeakerName(card.id, seg.speakerEntry));
+      if (seg.speaker) visible.push(seg.speaker);
+      for (const id of d.entryIdsInText(seg.text)) {
+        assert.ok(!forbidden.includes(id), card.id + ' links to an answer');
+      }
+      visible.push(seg.text.replace(/\{\{e_[a-z0-9_]+\|([^}]+)\}\}/g, '$1'));
+    }
+    const text = visible.join('\n').toLowerCase();
+    for (const eid of forbidden) {
+      for (const name of [d.entryDef(eid).name, ...(aliases[eid] ?? [])]) {
+        assert.ok(!text.includes(name.toLowerCase()), card.id + ' reveals ' + name);
+      }
+    }
+  }
+}
 function play(language, difficulty, order) {
   const h = harness(language), {logic:l, store:s, data:d, save:v, locale:i} = h;
   assert.equal(i.getLocale(), language, 'book-specific language preference');
+  checkPuzzleNames(d, language);
   assert.equal(d.GAME_LOCALES.join(','), 'zh-CN,en');
   i.setLocale('de'); assert.equal(i.getLocale(), language, 'unfinished languages cannot be selected');
   l.newGame(); l.setDifficulty(difficulty);

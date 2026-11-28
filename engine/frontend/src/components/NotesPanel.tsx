@@ -1,7 +1,7 @@
 // 故事页：已进入各卷的开场 + 过关后的回顾 + 通关后的结局（目录按页列出，正文即图文长廊）
 import { useEffect, useState } from 'react';
 import { t } from '../i18n';
-import { allLevels, data, levelChapterTitle, recapOf } from '../game/data';
+import { allLevels, data, GAME_ID, levelChapterTitle, recapOf } from '../game/data';
 import { levelCleared } from '../game/logic';
 import { playCue } from '../game/sfx';
 import { setUi, useGame, useUi } from '../game/store';
@@ -173,7 +173,7 @@ export default function NotesPanel() {
         </div>
       </nav>
 
-      <section className="notes-story story-gallery">
+      <section className={`notes-story story-gallery${GAME_ID === 'slr' ? ' slr-story' : ''}`}>
         <div className="story-spread">
           {piece.kind === 'intro' ? (
             <RecapGallery

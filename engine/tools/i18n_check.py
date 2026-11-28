@@ -9,6 +9,7 @@ import sys
 from collections import Counter
 from pathlib import Path
 from i18n_project import BOOK, GAME_ID
+from i18n_apply_glossary import card_names
 from i18n_strings import walk, get_at, set_at
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -103,6 +104,7 @@ def check(loc: str, pack=None) -> list[str]:
                 errs.append(f"{loc} {c['id']} col {c.get('col')!r} != {expect_col!r}")
         except (ValueError, KeyError):
             errs.append(f"{loc} {c['id']} col cannot map")
+        labels = card_names(gloss, names, c["id"], loc)
         for zs, ps in zip(z["segments"], c["segments"]):
             zm, zn = marks(zs.get("text", ""))
             pm, pn = marks(ps.get("text", ""))
@@ -111,8 +113,8 @@ def check(loc: str, pack=None) -> list[str]:
             if zn != pn:
                 errs.append(f"{loc} {c['id']} NPC marks differ")
             for eid, shown in pm:
-                if eid in names and shown != names[eid]:
-                    errs.append(f"{loc} {c['id']} {{{{ {eid}|{shown} }}}} != {names[eid]}")
+                if eid in labels and shown != labels[eid]:
+                    errs.append(f"{loc} {c['id']} {{{{ {eid}|{shown} }}}} != {labels[eid]}")
 
     # 非汉字玩家文不得仍是大段汉字
     if loc in ("de", "en", "es", "fr", "hi"):

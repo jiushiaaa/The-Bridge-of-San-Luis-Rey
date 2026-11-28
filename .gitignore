@@ -44,3 +44,11 @@ coverage/
 *.pdf
 *.epub
 
+
+# Local archives from the retired independent prototype
+/game/
+/tools/build_content.py
+/tools/test_engine.mjs
+/tools/validate_content.py
+/docs/history/
+/文案编辑/历史版本/

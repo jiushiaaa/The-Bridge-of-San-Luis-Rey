@@ -3,7 +3,7 @@
     "name": "玛丽亚",
     "type": "person",
     "tier": "major",
-    "desc": "蒙特马约尔侯爵夫人，住在利马，用信件维系与远方女儿的关系。",
+    "desc": "蒙特马约尔侯爵夫人，久居利马深宅，把对远方女儿的渴望与不安，一字一句折进越洋书信。",
     "look": "Elderly Peruvian noblewoman, red wig slightly askew, tired broad lined face, anxious intelligent brown eyes, brown brocade dress and fur-trimmed mantle.",
     "variants": {
       "child": {
@@ -21,7 +21,7 @@
     "name": "克拉拉",
     "type": "person",
     "tier": "major",
-    "desc": "玛丽亚的女儿，聪明而自持，婚后远赴西班牙，也慷慨帮助身边的人。",
+    "desc": "玛丽亚之女，聪慧而冷峻，远嫁西班牙以求喘息，对旁人慷慨周全，唯独在母亲面前筑起高墙。",
     "look": "Adult Spanish-Peruvian noblewoman, tall poised figure, chestnut hair, pale olive skin, intelligent restrained eyes, elegant ivory and sage dress, no modern makeup.",
     "variants": {
       "child": {
@@ -33,21 +33,21 @@
     "name": "佩皮塔",
     "type": "person",
     "tier": "major",
-    "desc": "由修院养大的少女，被送去给侯爵夫人作伴，尽力承担超出年龄的期待。",
+    "desc": "圣罗莎修院养大的孤女，被送往侯爵府侍奉作伴，过早把顺从与重担当成自己的本分。",
     "look": "Fourteen-year-old Peruvian orphan girl, medium olive-brown complexion, dark brown eyes, oval face, straight dark-brown hair braided and pinned low, faded brown dress with ivory collar, no jewelry."
   },
   "e_abbess": {
     "name": "皮拉尔院长",
     "type": "person",
     "tier": "core",
-    "desc": "圣罗莎修院的管理者，照料病人与孤儿，为妇女争取尊严，也急于为自己的事业寻找接班人。",
+    "desc": "圣罗莎修院院长，终日奔走于病榻、孤儿与账簿之间，渴望替利马的弱女子撑起一方庇护，却也急切寻找继承者。",
     "look": "Older stout Peruvian abbess, plain scrubbed ruddy face, kind intense black eyes, black veil and cream wimple, worn dark habit, practical hands, no luxury ornament."
   },
   "e_camila": {
     "name": "卡米拉",
     "type": "person",
     "tier": "core",
-    "desc": "从咖啡馆歌女成长为名演员，艺名佩里科尔；在舞台、情爱、体面身份与母亲的责任之间寻找生活。",
+    "desc": "从街头咖啡馆歌女跃升为利马名伶，艺名“佩里科拉”；在喝彩、情爱、体面门第与母亲的牵挂间反复挣扎。",
     "look": "Adult Peruvian actress, fine long nose, olive complexion, dark expressive eyes, dark wavy hair pinned back, tired slightly childish mouth at rest, muted terracotta theatre gown.",
     "variants": {
       "child": {
@@ -62,7 +62,7 @@
     "name": "皮奥",
     "type": "person",
     "tier": "core",
-    "desc": "人们叫他叔叔，实际并无亲缘；见多识广的漂泊者和戏剧导师，对才华的热爱夹杂着掌控他人的愿望。",
+    "desc": "人人唤他叔叔，实则无血缘之亲；通晓世故与西班牙戏剧的漂泊导师，真心怜惜才华，却也难舍掌控的欲念。",
     "look": "Thin Castilian man around fifty, sparse moustache and wispy short beard, large sad alert black eyes, receding dark hair, weathered unhandsome face, worn brown coat.",
     "variants": {
       "young": {
@@ -74,308 +74,308 @@
     "name": "埃斯特班",
     "type": "person",
     "tier": "major",
-    "desc": "在修院长大的双胞胎之一，与兄弟共同劳动，习惯把两人的生活看作整体。",
+    "desc": "修院门口捡来的双生子之一，与兄弟同劳同息，久而久之，把两人的命运活成同一条影子。",
     "look": "Twenty-two-year-old Peruvian twin man, straight-backed lean laborer, dark uncut hair, black eyes under a heavy fringe, olive skin, plain faded brown shirt. Physically indistinguishable from Manuel; no distinguishing scar or color code."
   },
   "e_manuel": {
     "name": "曼努埃尔",
     "type": "person",
     "tier": "major",
-    "desc": "埃斯特班的双生兄弟，做过抄写员与苦力，对女演员产生难以言说的倾慕。",
+    "desc": "埃斯特班的双生兄弟，做过抄写员与码头苦力，对女伶卡米拉生出一段无法向兄弟开口的倾慕。",
     "look": "Twenty-two-year-old Peruvian twin man, same face and body as Esteban, straight-backed lean laborer, dark uncut hair, black eyes under a heavy fringe, olive skin, plain faded brown shirt. No artificial distinguishing scar or color code."
   },
   "e_captain": {
     "name": "阿尔瓦拉多船长",
     "type": "person",
     "tier": "major",
-    "desc": "走过许多海域的航海者，寡言、可靠，女儿的去世长久地留在他的生活中。",
+    "desc": "踏遍大洋的航海者，寡言笃实；女儿早逝后，他仍像在等一个远行未归的人。",
     "look": "Broad strong older sea captain, deeply weathered sun-darkened face, plain short dark-gray hair, gray stubble, steady sad eyes, simple dark wool coat, no pirate symbols or modern uniform."
   },
   "e_jaime": {
     "name": "海梅",
     "type": "person",
     "tier": "major",
-    "desc": "卡米拉与总督的儿子，体弱而严肃，珍惜阳光，不愿让别人看见自己的发作。",
+    "desc": "卡米拉与总督的幼子，生来体弱而神情早熟，贪恋日光，发作时最怕旁人投来怜悯的目光。",
     "look": "Delicate small boy, dark thoughtful eyes and forehead like Camila, pale olive skin, fine dark hair, worn garnet velvet clothes, quiet dignity, no exaggerated illness. Age at accident unspecified; portray a young child."
   },
   "e_viceroy": {
     "name": "安德烈斯总督",
     "type": "person",
     "tier": "major",
-    "desc": "秘鲁总督，卡米拉的恋人，精于宫廷礼仪，也受病痛、权势与厌倦困扰。",
+    "desc": "秘鲁总督，卡米拉的旧日情人，深谙马德里宫廷的优雅礼数，却也困在痛风、权柄与殖民地的倦怠里。",
     "look": "Aging grand Spanish viceroy, heavy dignified face, graying curled hair, rich but restrained dark burgundy coat, sedentary posture, amber candlelight, no fantasy crown."
   },
   "e_archbishop": {
     "name": "利马大主教",
     "type": "person",
     "tier": "minor",
-    "desc": "爱好语言、音乐与美食，也常为行动寻找推辞的教会高位者。",
+    "desc": "嗜好辞章、圣乐与美馔的利马大主教，总能替自己的袖手旁观找到体面的神学辞令。",
     "look": "Heavy older cleric with a large face, small kindly witty black eyes, violet satin clerical robes, pearl-pale hands, humane literary portrait without caricature."
   },
   "e_juniper": {
     "name": "胡尼佩尔",
     "type": "person",
     "tier": "major",
-    "desc": "目睹桥难的方济各会修士，用多年调查追问五个人的死亡是否具有天意。",
+    "desc": "亲眼看见索桥坠落的方济各会修士，耗费六年逐一访查五位死者的生平，试图为这场灾难寻出天意的刻度。",
     "look": "Small earnest middle-aged Franciscan friar, close-cropped dark hair with modest tonsure, weathered gentle face, plain brown wool habit and cord belt, a simple bound notebook."
   },
   "e_lima": {
     "name": "利马",
     "type": "place",
     "tier": "major",
-    "desc": "小说中人们交错生活的城市，教堂、剧院、宅邸与码头各有自己的声音。",
+    "desc": "秘鲁总督区的首府，终年笼在海雾与钟声里；圣堂、剧院、朱红宅邸与港口各藏着各自的体面与秘密。",
     "look": "Colonial Lima around 1714, adobe walls, wooden balconies and cathedral towers, pedestrians in period dress, no modern vehicles."
   },
   "e_palace": {
     "name": "侯爵府",
     "type": "place",
     "tier": "major",
-    "desc": "玛丽亚在利马的宅邸，华贵、宽敞，却容纳着母女间长久的疏离。",
+    "desc": "玛丽亚在利马的府邸，庭院深广、器物华贵，却关不住母女之间经年的寒意与孤寂。",
     "look": "Peruvian baroque domestic mansion, green carved wooden balcony, writing desk, faded rich fabrics, quiet empty rooms."
   },
   "e_spain": {
     "name": "西班牙",
     "type": "place",
     "tier": "minor",
-    "desc": "克拉拉婚后的居所，也是秘鲁许多人不断回望的远方。",
+    "desc": "克拉拉远嫁后的居所，也是所有流寓利马的殖民地贵族梦寐以求、却再难回去的故国。",
     "look": "Distant eighteenth-century Spanish harbor and warm stone town seen across a gray-blue sea, a small sailing vessel."
   },
   "e_harbor": {
     "name": "利马海港",
     "type": "place",
     "tier": "major",
-    "desc": "远行者和海运货物往返的海岸，母女的告别与兄弟的劳动都发生在这里。",
+    "desc": "卡亚俄外海的码头，商船、越洋邮袋与苦力的汗水在此交汇，见证过母女的死别与兄弟的谋生。",
     "look": "Eighteenth-century Peruvian Pacific harbor, wooden sailing ships, hand-carried crates and simple boats, pearl clouds over water."
   },
   "e_convent": {
     "name": "圣罗莎修院",
     "type": "place",
     "tier": "major",
-    "desc": "院长照料孤儿与病人的地方，有洗衣池、病房和每日需要筹措的开销。",
+    "desc": "皮拉尔院长主持的修院，白墙之内有洗衣池、传染病房与孤儿的祷声，也有日日捉襟见肘的用度。",
     "look": "Austere colonial Peruvian convent courtyard, stone laundry trough, white linen, shade trees, warm adobe walls and open cloister."
   },
   "e_theatre": {
     "name": "利马剧院",
     "type": "place",
     "tier": "major",
-    "desc": "演员与抄写员谋生的场所，舞台上的喝彩与后台的苛求往往同时存在。",
+    "desc": "利马人寻欢与议论是非的去处，台前是丝绒与喝彩，幕后却藏着严苛的调教与讨生活的艰辛。",
     "look": "Small colonial theatre, candlelit stage, upper wooden boxes, faded curtain, intimate practical backstage, no electric light."
   },
   "e_shrine": {
     "name": "克卢克桑布夸圣所",
     "type": "place",
     "tier": "minor",
-    "desc": "安第斯山中的朝圣地，白墙、钟声、喷泉与清澈的空气环绕着它。",
+    "desc": "安第斯山深处的朝圣地，白墙映着雪峰，圣堂钟声清冽，仿佛能让人暂时忘了利马的尘嚣。",
     "look": "Whitewashed Andean sanctuary in a small mountain town, stone fountain, llamas and layered peaks, clear cold afternoon."
   },
   "e_inn": {
     "name": "山中客栈",
     "type": "place",
     "tier": "major",
-    "desc": "朝圣途中暂住的房间，两封命运不同的信在这里被写下、读到或撕毁。",
+    "desc": "朝圣途中的山间落脚处，炭火盆微弱地亮着，两封截然不同的信在这里写就、被读见，又有一封化作碎纸。",
     "look": "Modest colonial Andean inn room, rough table, charcoal brazier, wicker hampers, candle and quill, mountain light."
   },
   "e_room": {
     "name": "双胞胎的房间",
     "type": "place",
     "tier": "major",
-    "desc": "兄弟共住的出租房，两张床与一张抄写桌见证了默契、隔阂和照料。",
+    "desc": "双生兄弟合租的小屋，两张窄床、一张抄写桌，盛过无需言语的默契，也盛过雨夜里说不出口的裂痕。",
     "look": "Plain rented room in colonial Lima, two simple cots, wooden copying table, candle, basin and folded cloth, no modern furniture."
   },
   "e_cuzco": {
     "name": "库斯科",
     "type": "place",
     "tier": "minor",
-    "desc": "埃斯特班漂泊后做抄写工作的城镇，船长到这里邀请他远航。",
+    "desc": "安第斯高原上的古城，埃斯特班逃离伤心之地后在此替大学抄录文书，直到船长推门而入。",
     "look": "Colonial Cuzco inn and highland square, layered stone foundations, Andes and clear cool dawn light."
   },
   "e_court": {
     "name": "总督府",
     "type": "place",
     "tier": "major",
-    "desc": "礼仪繁复的权力中心，也有聚谈到天明、暂时排遣乡愁的夜宴。",
+    "desc": "秘鲁总督府，礼仪森严得近乎窒息，却也有彻夜不散的烛光夜宴，供异乡人借着诗与笑谈暂忘乡愁。",
     "look": "Colonial Peruvian palace supper room, tall window facing dawn, brocade tablecloth, fruit, chocolate cups and fading candles."
   },
   "e_garden": {
     "name": "法式花园",
     "type": "place",
     "tier": "major",
-    "desc": "山中仿照欧洲营建的花园，皮奥与卡米拉曾在黄昏的长椅旁交谈。",
+    "desc": "山中仿照欧陆规制修筑的园林，修剪整齐的树篱与石椅旁，皮奥与卡米拉曾在暮色里各怀心事。",
     "look": "French formal garden terraces in the Andes, chipped marble bench, balustrade and distant Pacific-facing valleys, dusk clouds."
   },
   "e_villa": {
     "name": "卡米拉的山庄",
     "type": "place",
     "tier": "major",
-    "desc": "卡米拉离开城市后的住所，病后紧闭的门窗使照料与拒绝反复相遇。",
+    "desc": "卡米拉染病退隐后的山间庄园，紧闭的百叶窗将同情与窥探一同挡在门外。",
     "look": "Secluded eighteenth-century Andean country villa, weathered adobe, closed wooden shutters, modest farm outbuildings, dewy grass."
   },
   "e_bridge": {
     "name": "圣路易斯雷大桥",
     "type": "place",
     "tier": "core",
-    "desc": "横跨河谷的植物纤维索桥，薄木板承载行人；五条不同的人生在一次寻常过河中相遇。",
+    "desc": "百年以前由印加人以植物纤维编就的悬索桥，横跨阿普里马克河谷；五段看似不相干的人生，在正午的日光下同时坠落。",
     "look": "Intact narrow braided-fiber suspension footbridge with thin wood planks across a deep Peruvian gorge, no stone arches or steel."
   },
   "e_jewels": {
     "name": "珠宝",
     "type": "item",
     "tier": "minor",
-    "desc": "身份与爱意常借它们表达，也可能变成负担或必须退还的馈赠。",
+    "desc": "在利马，宝石与金饰常被当成门第与宠爱的凭据，有时却重得像一副让人抬不起头的挽具。",
     "look": "Old gold earrings and necklaces on plain brown cloth, understated colonial jewelry, warm daylight, no modern display case."
   },
   "e_goldchain": {
     "name": "金链",
     "type": "item",
     "tier": "major",
-    "desc": "克拉拉希望母亲替国王另寻的首饰，在信中变成一次走入画作的想象。",
+    "desc": "克拉拉托母亲替国王另寻的一条金链，在玛丽亚的信里化作一段午夜踏入画框的奇想。",
     "look": "Fine seventeenth-century Spanish gold chain on a folded cream letter beside a corner of an old oil portrait, no legible writing."
   },
   "e_letters": {
     "name": "母女书信",
     "type": "item",
     "tier": "core",
-    "desc": "在秘鲁与西班牙之间往返的信件，既有机智的见闻，也有未能当面承受的索求与迟来的宽厚。",
+    "desc": "跨越太平洋与大西洋的纸页，既留着利马最锋利的见闻，也藏着母亲不敢当面索求的怯意与迟来的宽容。",
     "look": "Bundle of folded handwritten letters, wax seal, feather quill and green wooden balcony light; writing indistinct."
   },
   "e_porridge": {
     "name": "粥",
     "type": "item",
     "tier": "minor",
-    "desc": "侯爵夫人常吃的食物，佩皮塔会特意向客栈厨子交代做法。",
+    "desc": "侯爵夫人病中常喝的热粥，佩皮塔总要亲自下楼叮嘱客栈厨子火候与做法。",
     "look": "Simple earthenware bowl of plain rice porridge on a worn inn table, warm steam and a wooden spoon."
   },
   "e_charcoal": {
     "name": "木炭",
     "type": "item",
     "tier": "minor",
-    "desc": "山中房间取暖所需的燃料，照看火盆也是佩皮塔的日常差事。",
+    "desc": "高原夜寒里取暖的木炭，添炭、守火盆，是佩皮塔在陌生的客栈里唯一握得住的差事。",
     "look": "Unlit black charcoal pieces in a small rough basket beside a clay brazier, gentle side light."
   },
   "e_secretletters": {
     "name": "秘密情书",
     "type": "item",
     "tier": "major",
-    "desc": "卡米拉交给曼努埃尔代笔的私信，收信人另有其人，内容须保密。",
+    "desc": "卡米拉托曼努埃尔代写的私信，字句滚烫却另有收信人，连他的双生兄弟也不许知晓。",
     "look": "Two separate folded letters beside an actress's stage wig and a small payment coin, quill on table, no readable words."
   },
   "e_scripts": {
     "name": "戏剧抄本",
     "type": "item",
     "tier": "major",
-    "desc": "需要抄写、背诵与排练的西班牙剧作，连接着兄弟的劳动与演员的技艺。",
+    "desc": "等待抄录、背诵与排演的西班牙黄金时代剧作，一头系着兄弟的生计，一头系着女伶的荣光。",
     "look": "Hand-copied seventeenth-century Spanish drama pages with quill and plain leather binding, illegible writing, backstage table."
   },
   "e_medicine": {
     "name": "药剂与膏药",
     "type": "item",
     "tier": "minor",
-    "desc": "理发师兼外科医师开出的治疗用品，未能使曼努埃尔的伤病好转。",
+    "desc": "理发师兼外科医士开出的药水与膏药，没能留住曼努埃尔在发热中流失的性命。",
     "look": "Plain small period earthenware medicine jar, folded linen and wooden spoon on a humble bedside table, no modern labels."
   },
   "e_cloth": {
     "name": "冷湿布",
     "type": "item",
     "tier": "major",
-    "desc": "医师吩咐每小时更换的敷布，成了照料者不敢停下、病人害怕到来的事。",
+    "desc": "医嘱每逢整点更换的冷湿敷布，成了照料者不敢违抗的戒律，也成了病人最恐惧的钟声。",
     "look": "Wet linen cloth over the rim of a simple water basin, a bedside candle and dawn light, no wound."
   },
   "e_crucifix": {
     "name": "十字架",
     "type": "item",
     "tier": "minor",
-    "desc": "病中的曼努埃尔曾借它起誓，收回疼痛中伤害兄弟的话。",
+    "desc": "高烧的曼努埃尔曾握着十字苦像起誓，愿天主作证，疼痛中的恶言并非他的本心。",
     "look": "Small plain worn wooden crucifix resting on cream bed linen, natural light, respectful unadorned still life."
   },
   "e_coin": {
     "name": "钱币",
     "type": "item",
     "tier": "minor",
-    "desc": "代笔的酬金与孩子的零用，显出不同关系里同一物件的不同分量。",
+    "desc": "推过桌面的代笔酬金，与母亲塞进幼子行囊的零用金币——同样的金属，在不同关系里称出截然不同的分量。",
     "look": "A single worn Spanish colonial gold coin on a plain wooden surface, historical indistinct embossing, no legible date."
   },
   "e_gift": {
     "name": "给院长的礼物",
     "type": "item",
     "tier": "major",
-    "desc": "埃斯特班离开前想购买的赠礼，他希望也代表亡兄；具体物品未被写明。",
+    "desc": "埃斯特班远航前想替自己与亡兄合买的一份赠礼，心意已定，具体物件却还来不及挑定。",
     "look": "A small open cloth money pouch and two cups on an inn table, an intentionally empty space where a future gift would be; do not invent a purchased object."
   },
   "e_shawl": {
     "name": "披巾",
     "type": "item",
     "tier": "minor",
-    "desc": "皮奥与卡米拉巡游时曾共用来包裹衣物，见证过旅途中的匮乏。",
+    "desc": "皮奥与卡米拉早年巡演时合用的一条旧披巾，裹过全部行囊，也裹过风餐露宿的岁月。",
     "look": "Worn brown woven shawl tied around a modest bundle of clothing on a quiet Pacific beach, soft dawn."
   },
   "e_mirror": {
     "name": "化妆镜",
     "type": "item",
     "tier": "major",
-    "desc": "演员整理面容的日常用具，也映出疲倦、病后希望和不期而来的注视。",
+    "desc": "后台的化妆镜映过无数次粉墨登场，也映出病后容颜的凋零与不甘被外人窥见的脆弱。",
     "look": "Small old framed mirror on a modest dressing table, pale cosmetic bowl and folded cloth, no reflected person, dignified quiet."
   },
   "e_stone": {
     "name": "发亮的小石头",
     "type": "item",
     "tier": "major",
-    "desc": "母亲给海梅的小物件，让他在失眠的黑夜里观看，材质未被原著说明。",
+    "desc": "卡米拉临别时放进海梅包袱里的小石头，在暗处微弱发亮，好让失眠的孩子不必独自盯着黑夜。",
     "look": "Extreme close-up of only a child's open palm holding one small ordinary pale mineral stone, dim soft light, no face or body, no magical aura or symbols."
   },
   "e_loneliness": {
     "name": "孤独",
     "type": "concept",
     "tier": "minor",
-    "desc": "在人群、家庭与华贵房间里，都可能找不到可以放心开口的人。",
+    "desc": "即便身处高门华屋或万众喝彩之中，人仍可能找不到一个能放心卸下防备的去处。",
     "look": "Two chairs separated by a patch of cold light in an otherwise warm colonial room, restrained symbolic still life."
   },
   "e_obedience": {
     "name": "服从",
     "type": "concept",
     "tier": "minor",
-    "desc": "习惯听从要求的女孩，有时难以判断自己何时可以离开原地。",
+    "desc": "自小学会听命的孩子，往往分不清顺从与忍耐的边界在哪里。",
     "look": "Long church-square shadow approaching a child's plain empty shoes at a doorstep, gentle symbolic illustration, no person."
   },
   "e_courage": {
     "name": "勇气",
     "type": "concept",
     "tier": "major",
-    "desc": "一个女孩用它评判求助信，一位母亲却由此开始重新审视自己怎样去爱。",
+    "desc": "少女用这个词审判自己的求援信，老母亲却因这个词第一次照见自己索爱时的怯懦。",
     "look": "A quill set down beside a fresh blank sheet and a torn letter, first dawn light on a rough table, no text."
   },
   "e_language": {
     "name": "双生私语",
     "type": "concept",
     "tier": "major",
-    "desc": "兄弟自幼创造的语言，只在彼此之间使用，外人的好奇使它难以开口。",
+    "desc": "双生兄弟自幼造出的密语，只够两个人彼此听懂；一落到外人的羽毛笔尖，便显得赤裸难堪。",
     "look": "Two close trails of pale ink curling together but remaining unreadable on warm paper, intimate hand-drawn rhythm, no invented alphabet."
   },
   "e_applause": {
     "name": "掌声",
     "type": "concept",
     "tier": "minor",
-    "desc": "它可以赞美技艺，也能纵容伤人；观众的热烈不保证台上人的满足。",
+    "desc": "剧院里的喝彩既能加冕技艺，也能纵容残忍；满堂掌声从不保证台上之人心里安宁。",
     "look": "Softly rendered clapping hands in a candlelit theatre audience, warm light and uncertain dark stage beyond, no faces."
   },
   "e_respectability": {
     "name": "体面身份",
     "type": "concept",
     "tier": "major",
-    "desc": "卡米拉离开剧场后努力争取的社会位置，带来新的门槛，也未消除旧的不安。",
+    "desc": "卡米拉卸妆之后苦苦营求的体面门第，换来了教堂前排的座位，却换不来心安。",
     "look": "A rich colonial glove resting beside a worn theatre shoe on a threshold, understated contrast, no words."
   },
   "e_providence": {
     "name": "天意",
     "type": "concept",
     "tier": "major",
-    "desc": "胡尼佩尔试图用调查证明的安排；书中人物有不同理解，事实并未给出定论。",
+    "desc": "胡尼佩尔修士穷尽六年想用卷宗证明的“天主圣意”；活着的人各有揣测，天穹却始终不落批注。",
     "look": "An unfinished hand-ruled investigation table with plain rows and columns on a desk beside a mountain window, quill and ink, no people, no legible words or numbers, no occult or geometric symbols."
   },
   "e_care": {
     "name": "照料",
     "type": "concept",
     "tier": "major",
-    "desc": "在人不能替彼此解除痛苦时，留下、送水、准备食物，仍是可以做的事。",
+    "desc": "人终究无法替另一个人代受生老病死，但端来一碗水、煮好一锅粥、留下来守夜，仍是尘世里仅有的事。",
     "look": "A lantern and a pitcher of water beside clean linen in a modest convent sickroom, warm ordinary light, no miraculous imagery."
   }
 }

@@ -1,3 +1,4 @@
+import { bookStorage } from '../game/bookStorage';
 // 语言检测 / 切换 / 持久化。叙事 JSON 的热替换由 data.ts 订阅。
 import { useSyncExternalStore } from 'react';
 
@@ -58,7 +59,7 @@ function detectLocale(): Locale {
     const q = new URLSearchParams(window.location.search).get('lang');
     if (enabled(q)) return q;
     try {
-      const stored = localStorage.getItem(storageKey);
+      const stored = bookStorage.getItem(storageKey);
       if (enabled(stored)) return stored;
     } catch {
       /* private mode */
@@ -111,18 +112,20 @@ export function subscribeLocale(fn: (loc: Locale) => void): () => void {
   };
 }
 
-/** 切换语言：写 localStorage、改 html lang、通知订阅者（data.ts 换叙事包、UI 重渲染） */
+/** 切换语言：写 bookStorage、改 html lang、通知订阅者（data.ts 换叙事包、UI 重渲染） */
 export function setLocale(next: Locale): void {
   if (!available.includes(next) || next === current) return;
   current = next;
   try {
-    localStorage.setItem(storageKey, next);
+    bookStorage.setItem(storageKey, next);
   } catch {
     /* ignore */
   }
   applyHtmlLang(next);
   listeners.forEach((fn) => fn(next));
 }
+
+export function restoreLocale(): void { setLocale(detectLocale()); }
 
 applyHtmlLang(current);
 

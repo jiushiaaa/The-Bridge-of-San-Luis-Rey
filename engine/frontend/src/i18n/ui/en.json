@@ -276,6 +276,8 @@
     "veiled": "Incomplete"
   },
   "archive": {
+    "viewArtwork": "View artwork",
+    "backToDossier": "Back to dossier",
     "canAnalyze": "Analyse",
     "canFill": "Fill",
     "analyzed": "Done",

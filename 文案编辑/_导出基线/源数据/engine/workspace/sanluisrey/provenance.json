@@ -1,0 +1,472 @@
+{
+  "frame": {
+    "intro1": [
+      "EN_D-P0023–P0033",
+      "EN_D-P0383"
+    ],
+    "intro2": [
+      "EN_D-P0110–P0117",
+      "EN_D-P0202"
+    ],
+    "intro3": [
+      "EN_D-P0277–P0302",
+      "EN_D-P0345–P0372"
+    ],
+    "ending": [
+      "EN_D-P0376–P0416"
+    ]
+  },
+  "cards": {
+    "c1_01": {
+      "source_anchors": [
+        "EN_D-P0036"
+      ],
+      "text_mode": "依据所列原著段落重述场景；对白连接与可感知细节可能有所重构。",
+      "text_sha256": "e702f2fa8ecc525d6c4cbac0724c2d987b47e6b7917398e7dc88525573509951"
+    },
+    "c1_02": {
+      "source_anchors": [
+        "EN_D-P0036",
+        "EN_D-P0043"
+      ],
+      "text_mode": "依据童年、婚姻及自省段落重构内心独白；不是原文引语。",
+      "text_sha256": "d06539cb5c8c6c49bc821a7718a99fe2f5871cf8a0fddb6394151bff36fca4d6"
+    },
+    "c1_03": {
+      "source_anchors": [
+        "EN_D-P0036",
+        "EN_D-P0038"
+      ],
+      "text_mode": "依据所列原著段落重述场景；对白连接与可感知细节可能有所重构。",
+      "text_sha256": "e6a96418fe7055e445a27453b9f30f16768148ae981a68bcf9f6929914ef4d47"
+    },
+    "c1_04": {
+      "source_anchors": [
+        "EN_D-P0036",
+        "EN_D-P0043"
+      ],
+      "text_mode": "重构母亲面对女儿疏离的独白。",
+      "text_sha256": "bdc84d53bdeb0ee5f43fdd440e239b5bc5653adad8ddb8d89e04fb0e0765ea49"
+    },
+    "c1_05": {
+      "source_anchors": [
+        "EN_D-P0036"
+      ],
+      "text_mode": "依据所列原著段落重述场景；对白连接与可感知细节可能有所重构。",
+      "text_sha256": "bc8f9837b1613dfafc3fc6ae6d65ee4fdfc181f99eca7747e08bb8cc6f2fd952"
+    },
+    "c1_06": {
+      "source_anchors": [
+        "EN_D-P0039"
+      ],
+      "text_mode": "据欧洲探亲失败及临行吻门的事实重构独白。",
+      "text_sha256": "0c0834630ab7b137ec1b0007f25504f6eb7995430e3b0c3a82ec5bac897a8d55"
+    },
+    "c1_07": {
+      "source_anchors": [
+        "EN_D-P0040",
+        "EN_D-P0041",
+        "EN_D-P0045",
+        "EN_D-P0046",
+        "EN_D-P0053",
+        "EN_D-P0049–P0050"
+      ],
+      "text_mode": "依据所列原著段落重述场景；对白连接与可感知细节可能有所重构。",
+      "text_sha256": "bc88cf6aee1aa802efa0daca9c8cb3da5fee97ef2c595dacb4d1991c65afc905"
+    },
+    "c1_08": {
+      "source_anchors": [
+        "EN_D-P0042",
+        "EN_D-P0043"
+      ],
+      "text_mode": "据阳台自省段落重构；保留母亲认识到自己控制欲的矛盾。",
+      "text_sha256": "21a3f63ca328488549d2db14e2ca62489a2799dba30ecac60c065a49486fad98"
+    },
+    "c1_09": {
+      "source_anchors": [
+        "EN_D-P0074",
+        "EN_D-P0075",
+        "EN_D-P0076",
+        "EN_D-P0077"
+      ],
+      "text_mode": "依据所列原著段落重述场景；对白连接与可感知细节可能有所重构。",
+      "text_sha256": "5b8d577d93d6b9b275a820f0c9b91b98eb279a4038c0bdb50452a40d029c928e"
+    },
+    "c1_10": {
+      "source_anchors": [
+        "EN_D-P0077",
+        "EN_D-P0086"
+      ],
+      "text_mode": "据佩皮塔对院长教育的回忆重构独白。",
+      "text_sha256": "ac515b2c3ebf9c5fd090270e19cc9601fbd8a6d99ea8ce955040779b25e20c72"
+    },
+    "c1_11": {
+      "source_anchors": [
+        "EN_D-P0078",
+        "EN_D-P0053"
+      ],
+      "text_mode": "依据所列原著段落重述场景；对白连接与可感知细节可能有所重构。",
+      "text_sha256": "bda6787baa74e7cda0944b56a9335c79a26e2d88c609b3c5d35667799f28accb"
+    },
+    "c1_12": {
+      "source_anchors": [
+        "EN_D-P0078"
+      ],
+      "text_mode": "根据被留在教堂门外的事件重构独白；并非原文逐句译文。",
+      "text_sha256": "3a70ebfd66d62b0b5d84b1d7a9c6a847eda0f8d298cf1c2debfade37ade50eef"
+    },
+    "c1_13": {
+      "source_anchors": [
+        "EN_D-P0049",
+        "EN_D-P0050",
+        "EN_D-P0269"
+      ],
+      "text_mode": "依据所列原著段落重述场景；对白连接与可感知细节可能有所重构。",
+      "text_sha256": "699015039898cbc07d664d8d342a995ffc3ddb7219788d6a154f17ff213a9c31"
+    },
+    "c1_14": {
+      "source_anchors": [
+        "EN_D-P0051",
+        "EN_D-P0054",
+        "EN_D-P0055",
+        "EN_D-P0056–P0073"
+      ],
+      "text_mode": "根据来访对话节译并连接；梦境由旁白明确限定。",
+      "text_sha256": "1f19e421e0ca4b3e2421fb914923702e490c5bbcab7c1aabe7ced977119bb12f"
+    },
+    "c1_15": {
+      "source_anchors": [
+        "EN_D-P0079–P0083"
+      ],
+      "text_mode": "依据所列原著段落重述场景；对白连接与可感知细节可能有所重构。",
+      "text_sha256": "010dddc526645b5d4a1d5d0996a0a953e9c3bc438eeabc8d0fab03c7915a4ea3"
+    },
+    "c1_16": {
+      "source_anchors": [
+        "EN_D-P0083",
+        "EN_D-P0084",
+        "EN_D-P0086"
+      ],
+      "text_mode": "据客栈布置与做饭事务重构独白。",
+      "text_sha256": "1b0fe578dd861537ec5e5d3bb5bca4aaa773315ca923acf8d04820244f324669"
+    },
+    "c1_17": {
+      "source_anchors": [
+        "EN_D-P0083–P0085"
+      ],
+      "text_mode": "依据所列原著段落重述场景；对白连接与可感知细节可能有所重构。",
+      "text_sha256": "24ed291a16ffbd97cfd54f6772f31d8ee36497ce5d312a68cbb5b50435262486"
+    },
+    "c1_18": {
+      "source_anchors": [
+        "EN_D-P0086–P0089"
+      ],
+      "text_mode": "据佩皮塔未寄出之信节译；省略以省略号表示，开头与末尾为改编连接。",
+      "text_sha256": "137261905c8fbdbb0c2a2f81e13c9fa2cb6e4b304fff84719ac9c096d0339882"
+    },
+    "c1_19": {
+      "source_anchors": [
+        "EN_D-P0088–P0107"
+      ],
+      "text_mode": "对话据英文节译；最后书信只写原著确证的态度，不伪造完整失载文本。",
+      "text_sha256": "2bb8f3bcb6b5d09cc7b31e3f03c49db8aacd11717691d232ea715c2c6999a509"
+    },
+    "c1_20": {
+      "source_anchors": [
+        "EN_D-P0103–P0107"
+      ],
+      "text_mode": "据撕信、失眠及侯爵夫人夜访重构内心；不把撕信解释成应受奖励的道德选择。",
+      "text_sha256": "ac44a49b087cd773caa977cd97fc7356612d245ef1e217c1fab46069199225fc"
+    },
+    "c2_01": {
+      "source_anchors": [
+        "EN_D-P0110"
+      ],
+      "text_mode": "依据所列原著段落重述场景；对白连接与可感知细节可能有所重构。",
+      "text_sha256": "acaf95d4e81f46368b64231eb7b72a083bd36236abd40367c1085b943cf05d8a"
+    },
+    "c2_02": {
+      "source_anchors": [
+        "EN_D-P0200",
+        "EN_D-P0110"
+      ],
+      "text_mode": "以院长后来回忆的少年回答为核心，重构当时内心；不把回忆出现位置误作事件发生时间。",
+      "text_sha256": "b8a3725fea8b835788fcc4e465f91e669f0ad30f496e26c6445b0492ce0d9159"
+    },
+    "c2_03": {
+      "source_anchors": [
+        "EN_D-P0111"
+      ],
+      "text_mode": "据语言访谈事件重构问答；兄弟给出的具体私语词形不见原文，因此不编造。",
+      "text_sha256": "323a43b70345ce4cf983742040318971a6e2b7781fc453655e6cfc5dc797136b"
+    },
+    "c2_04": {
+      "source_anchors": [
+        "EN_D-P0112",
+        "EN_D-P0113"
+      ],
+      "text_mode": "据避开共同出行与共同劳动的描写重构独白；不将小说的心灵感应写成可验证超能力。",
+      "text_sha256": "629c69c24a95185f3f6eedb165b91b21f8ed25f07e8b3f3ac09b1f3643b58ffa"
+    },
+    "c2_05": {
+      "source_anchors": [
+        "EN_D-P0114–P0117"
+      ],
+      "text_mode": "依据所列原著段落重述场景；对白连接与可感知细节可能有所重构。",
+      "text_sha256": "adf4057ac23af6f48f70ab85090db6d8fc07abcd2560b6ba09ca7f456ef4cbef"
+    },
+    "c2_06": {
+      "source_anchors": [
+        "EN_D-P0118–P0150"
+      ],
+      "text_mode": "据代笔事件重构；两封信的收信人与用途保持原著，不沿用 OCR 中的异常单词。",
+      "text_sha256": "b4d8ccc46559ea23e6c3558d654df4c93e870b0a443b31ff142bdabd97116167"
+    },
+    "c2_07": {
+      "source_anchors": [
+        "EN_D-P0151–P0157"
+      ],
+      "text_mode": "依据所列原著段落重述场景；对白连接与可感知细节可能有所重构。",
+      "text_sha256": "2a02453bf00d46f9dbdba72b8c0eaa6e6596c50fde94813bc76200a59b286145"
+    },
+    "c2_08": {
+      "source_anchors": [
+        "EN_D-P0158–P0170"
+      ],
+      "text_mode": "据原文争执节译；不把放弃情爱当作获得好结局的选择题。",
+      "text_sha256": "dd35e0ee8af60d3953c309ce284b43058aefb15a0e0bd41d4a0a056eae089102"
+    },
+    "c2_09": {
+      "source_anchors": [
+        "EN_D-P0171–P0175",
+        "EN_D-P0195"
+      ],
+      "text_mode": "依据所列原著段落重述场景；对白连接与可感知细节可能有所重构。",
+      "text_sha256": "bf986f4be37d0c232c56def59a476804cfd6fdfa8a832e066386a6d3f1296a22"
+    },
+    "c2_10": {
+      "source_anchors": [
+        "EN_D-P0176–P0196"
+      ],
+      "text_mode": "据清醒时对话节译；同时保留诅咒、否认与疼痛状态，避免替人物作心理定论。",
+      "text_sha256": "28293479788f8b1ae38f03dfabf684a22cfe883012c6a97bf419f7d30f05080d"
+    },
+    "c2_11": {
+      "source_anchors": [
+        "EN_D-P0197–P0208"
+      ],
+      "text_mode": "依据所列原著段落重述场景；对白连接与可感知细节可能有所重构。",
+      "text_sha256": "a9db7fa2b558ea0fffcb066b613610bfda1aa0ae4204a565a4b6e03f888855f8"
+    },
+    "c2_12": {
+      "source_anchors": [
+        "EN_D-P0197–P0208"
+      ],
+      "text_mode": "据丧兄后自称曼努埃尔的行为重构内心，不作临床诊断，不把虚构内心当调查证词。",
+      "text_sha256": "c14334eb206e3bc20fd8deb4e3b10f08e3dad4ad74e8a58d86b6ffef696aa97d"
+    },
+    "c2_13": {
+      "source_anchors": [
+        "EN_D-P0209"
+      ],
+      "text_mode": "依据所列原著段落重述场景；对白连接与可感知细节可能有所重构。",
+      "text_sha256": "13450761e7dfba261911446a8b57cfe625bb0f60d975d264ad735772c6ac13da"
+    },
+    "c2_14": {
+      "source_anchors": [
+        "EN_D-P0209",
+        "EN_D-P0115",
+        "EN_D-P0155"
+      ],
+      "text_mode": "原著仅记一次欲言又止的来访；这里的未出口念头为改编，不编造向卡米拉追责的实际对话。",
+      "text_sha256": "124d06de68d6f4f6a84901572b72ce01bbcf99339c0691475c93e5aa41164ea9"
+    },
+    "c2_15": {
+      "source_anchors": [
+        "EN_D-P0211–P0241"
+      ],
+      "text_mode": "依据库斯科厨房相遇节译；保留船长起初提议兄弟同行，以及幸存者重新报出自己的名字。",
+      "text_sha256": "18c69fa324971f7daf965987ab9aca1ba7714922ba12471ea7f094aa4ab2dbfb"
+    },
+    "c2_16": {
+      "source_anchors": [
+        "EN_D-P0242–P0247"
+      ],
+      "text_mode": "据晚饭时关于船上工作和睡眠的发言节译重构；删除关于冒险方式的逐项列举，不把心理危机做玩法。",
+      "text_sha256": "fba9fa50e1b2a28cfa7dfec34f14ca21e1401ac180b557859f2f85dd7af568bd"
+    },
+    "c2_17": {
+      "source_anchors": [
+        "EN_D-P0247–P0250",
+        "EN_D-P0210"
+      ],
+      "text_mode": "据赠礼谈话节译；不编造礼物具体品种，不把侯爵夫人对船长的推测当其自述事实。",
+      "text_sha256": "b7fab6a3271ea43e568e46f63a0af193e4d58a7bfb503d9035115c9b3a60184d"
+    },
+    "c2_18": {
+      "source_anchors": [
+        "EN_D-P0251–P0263"
+      ],
+      "text_mode": "根据出发前的犹疑重构内心；不补写原著未给出的自我诊断。",
+      "text_sha256": "d539c4d8f8946425d987b22d90aa5d9e9d79b0f6cf271d9aa02a0828ca9949be"
+    },
+    "c2_19": {
+      "source_anchors": [
+        "EN_D-P0263–P0264"
+      ],
+      "text_mode": "呈现危机与船长干预，省略自伤方式和准备细节；不设置方法选择、计时或失败惩罚。",
+      "text_sha256": "94e963457f7acd8425b84ff6b083a70f0244a69befdadfabaf7d2f9356a10545"
+    },
+    "c2_20": {
+      "source_anchors": [
+        "EN_D-P0265"
+      ],
+      "text_mode": "出发路上的短独白为改编；船长监督货运、埃斯特班过桥及坠桥均为原著事实，不赋予其自杀意图。",
+      "text_sha256": "4ca79feebea8fe0e763ad88676d47fe7c1b752e3c7fff268e77deba280dfff87"
+    },
+    "c3_01": {
+      "source_anchors": [
+        "EN_D-P0272–P0276"
+      ],
+      "text_mode": "依据所列原著段落重述场景；对白连接与可感知细节可能有所重构。",
+      "text_sha256": "5197474816fa82f326e6ecf54367756c3a6d87f8f8e21ac568284174919104a7"
+    },
+    "c3_02": {
+      "source_anchors": [
+        "EN_D-P0273–P0277"
+      ],
+      "text_mode": "根据独居、训练动物与三个志向重构独白，保持人物自我辩解的归属。",
+      "text_sha256": "044b866f318edd7019dab372b8078f0bd782a6837875c4a1868fc9dd5a19f1bc"
+    },
+    "c3_03": {
+      "source_anchors": [
+        "EN_D-P0277"
+      ],
+      "text_mode": "依据所列原著段落重述场景；对白连接与可感知细节可能有所重构。",
+      "text_sha256": "62e3817f60986d3e04de8b38504db783cf3db507424c3308d247cd73788ab0b4"
+    },
+    "c3_04": {
+      "source_anchors": [
+        "EN_D-P0277–P0278"
+      ],
+      "text_mode": "据两人的巡游、风暴与临时劳动重构独白，不虚构有名有姓的旅伴或精确日期。",
+      "text_sha256": "127138aac47ece9cc22fa692fac94aa23c96e025f241c0e37f560392278dc43d"
+    },
+    "c3_05": {
+      "source_anchors": [
+        "EN_D-P0279–P0302"
+      ],
+      "text_mode": "据化妆间争执节译，保留技艺追求与伤害性训练并存。",
+      "text_sha256": "3042bc039e0da93e67db226ead5ee78df465c473a00be016dca146ab156a5c2d"
+    },
+    "c3_06": {
+      "source_anchors": [
+        "EN_D-P0303"
+      ],
+      "text_mode": "据维科·德·巴雷拉孙女观演事件重构皮奥的观察；该诗人按小说人物呈现，不编造现实传记。",
+      "text_sha256": "a26dc2bc901c0c43cdb4abf2a92cc7bc0495e800b24beabe4515b9811f397b43"
+    },
+    "c3_07": {
+      "source_anchors": [
+        "EN_D-P0306–P0312"
+      ],
+      "text_mode": "依据所列原著段落重述场景；对白连接与可感知细节可能有所重构。",
+      "text_sha256": "dc2a3937f5240e096262aae93eedf1e9e833dcca0fea83789fbe7867f0062c7e"
+    },
+    "c3_08": {
+      "source_anchors": [
+        "EN_D-P0304–P0307",
+        "EN_D-P0313"
+      ],
+      "text_mode": "根据艺术倦怠、宫廷生活与内心冲突重构独白。",
+      "text_sha256": "679aabb6df4b6d4c46369a4c78ef3fc6c78ed8182506f72ea23fcae1b988b4d0"
+    },
+    "c3_09": {
+      "source_anchors": [
+        "EN_D-P0314–P0316"
+      ],
+      "text_mode": "依据所列原著段落重述场景；对白连接与可感知细节可能有所重构。",
+      "text_sha256": "c46b946d1f1a0a439366567a085ff4a40a7e1f0b9a2dbc73c566e5ee3a5ebe3e"
+    },
+    "c3_10": {
+      "source_anchors": [
+        "EN_D-P0315"
+      ],
+      "text_mode": "依据山中社交生活与海梅的幼年描写重构母亲观察；此处七岁属于原著较早肖像，不作为断桥时年龄。",
+      "text_sha256": "52e47870cad749b0d1b863fe6e2333374e4f500881188db24ec8a4a87089c65c"
+    },
+    "c3_11": {
+      "source_anchors": [
+        "EN_D-P0317–P0342"
+      ],
+      "text_mode": "据黄昏花园对话节译，保留卡米拉拒绝重返舞台、皮奥迟来的道歉。",
+      "text_sha256": "e3d373885c862ecfef0b51b4a033be61f70667f5cd8a1fb8d8e2c81dbe24b588"
+    },
+    "c3_12": {
+      "source_anchors": [
+        "EN_D-P0316–P0317"
+      ],
+      "text_mode": "据被冷落后上楼陪孩子的探访重构内心；与花园对谈是不同次探访中的行为。",
+      "text_sha256": "0ef9fd6eb03a26221db35836128e1192b42db75d18980aaa4f02dcd0706410be"
+    },
+    "c3_13": {
+      "source_anchors": [
+        "EN_D-P0343–P0344"
+      ],
+      "text_mode": "依据所列原著段落重述场景；对白连接与可感知细节可能有所重构。",
+      "text_sha256": "6565136c0238bd97b875732bfa232888c82f4183cdc46b868a77f3942b5773ad"
+    },
+    "c3_14": {
+      "source_anchors": [
+        "EN_D-P0343–P0344"
+      ],
+      "text_mode": "据病后拒绝探访的心理描写重构独白；不是旁白认同她对所有来访者的猜测。",
+      "text_sha256": "22574b867e255e995bc73c313599eff8e0a6e72368dd2642bdd776d5716bad07"
+    },
+    "c3_15": {
+      "source_anchors": [
+        "EN_D-P0345–P0347"
+      ],
+      "text_mode": "依据所列原著段落重述场景；对白连接与可感知细节可能有所重构。",
+      "text_sha256": "9e5777b388416203e2c5b59eaaa7c960078978b1646cbb6b414e636baf20ad12"
+    },
+    "c3_16": {
+      "source_anchors": [
+        "EN_D-P0347–P0348",
+        "EN_D-P0363–P0367"
+      ],
+      "text_mode": "据被逐后返回山中及教养愿望重构内心；策略是人物的自我辩护，不是游戏给出的正确建议。",
+      "text_sha256": "97ada7518cd07ba2753501aa6b176facfaa7950efa745d6812c56608d53253c6"
+    },
+    "c3_17": {
+      "source_anchors": [
+        "EN_D-P0348–P0362"
+      ],
+      "text_mode": "埃斯特雷娅是皮奥临时假扮的身份，不新增为真实出场少女。",
+      "text_sha256": "19f4c794cec61f1fe45b6c4bfe3cedf3a3dea3ba5be273647ee6b8ebefafb598"
+    },
+    "c3_18": {
+      "source_anchors": [
+        "EN_D-P0363–P0373"
+      ],
+      "text_mode": "据教养与索债谈话节译；保留海梅愿意这一前提，不以感恩代替同意。",
+      "text_sha256": "934baac8f935d444a34a6dcef6016e60d05a4c90264a53ea42cc32ca44d92c1c"
+    },
+    "c3_19": {
+      "source_anchors": [
+        "EN_D-P0374",
+        "EN_D-P0023–P0033",
+        "EN_D-P0383"
+      ],
+      "text_mode": "依据所列原著段落重述场景；对白连接与可感知细节可能有所重构。",
+      "text_sha256": "f4acceb3521623b7c28db57f0f362b813fe2ac69c0e3f7e1922c0b54b53e16b4"
+    },
+    "c3_20": {
+      "source_anchors": [
+        "EN_D-P0372–P0374"
+      ],
+      "text_mode": "据同意条件及母亲所赠两件物品重构出发前独白；不赋予石头魔力或预知意义。",
+      "text_sha256": "fda9998b933716d3fbc55c88b8bbb5c62ac94703e111083d3654136b1fa15afe"
+    }
+  }
+}

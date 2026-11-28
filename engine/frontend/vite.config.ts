@@ -1,4 +1,4 @@
-import { defineConfig } from 'vite';
+import { defineConfig, transformWithEsbuild } from 'vite';
 import react from '@vitejs/plugin-react';
 import fs from 'node:fs';
 import path from 'node:path';
@@ -29,6 +29,8 @@ export default defineConfig({
   publicDir: 'public',
   build: {
     outDir: 'dist',
+    // Keep the printed UI textures with the stylesheet when exporting the single HTML file.
+    assetsInlineLimit: file => file.startsWith(path.join(HERE, 'src/assets/ticket-')) || undefined,
     assetsDir: 'app',
     rollupOptions: { output: { inlineDynamicImports: true } },
   },
@@ -61,6 +63,15 @@ export default defineConfig({
   },
   plugins: [
     react(),
+    {
+      name: 'uisfx-explicit-preference-store',
+      enforce: 'pre',
+      transform(code, id) {
+        if (!id.endsWith('/uisfx/dist/index.js')) return;
+        // Audio settings use the book's SDK save. Disable the library's optional browser fallback.
+        return transformWithEsbuild(code, id, { loader: 'js', define: { 'window.localStorage': 'undefined' } });
+      },
+    },
     {
       name: 'game-assets-dev',
       configureServer(server) {

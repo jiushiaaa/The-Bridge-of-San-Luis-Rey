@@ -1,3 +1,4 @@
+import { bookStorage } from './bookStorage';
 // 背景音乐：与 UI 音效分轨。播放模型（doc/14-bgm-pipeline.md · doc/09 §1）：
 //   歌单按关：进入某一关 → 清空歌单，只放本关开篇曲（stage=关号且无 unlockCard）并起播；
 //   本关的卡曲随情节卡验证完成逐首解锁 → 入单并立刻切过去播，播放器亮起「新曲」光效；
@@ -131,7 +132,7 @@ function isMode(v: unknown): v is BgmMode {
 
 function loadPref(): void {
   try {
-    const raw = localStorage.getItem(PREF_KEY);
+    const raw = bookStorage.getItem(PREF_KEY);
     if (!raw) return;
     const p = JSON.parse(raw) as Partial<Pref>;
     if (isMode(p?.mode)) mode = p.mode;
@@ -142,14 +143,17 @@ function loadPref(): void {
 
 function savePref(): void {
   try {
-    localStorage.setItem(PREF_KEY, JSON.stringify({ mode } satisfies Pref));
+    bookStorage.setItem(PREF_KEY, JSON.stringify({ mode } satisfies Pref));
   } catch {
     /* ignore */
   }
 }
 
-loadPref();
-snapCache = makeSnap();
+export function restoreMusicPreferences(): void {
+  loadPref();
+  snapCache = makeSnap();
+}
+restoreMusicPreferences();
 
 function ensureAudio(): HTMLAudioElement {
   if (!audio) {

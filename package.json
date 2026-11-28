@@ -4,6 +4,8 @@
   "private": true,
   "type": "module",
   "scripts": {
+    "copy:export": "python3 scripts/export-copy.py",
+    "copy:check": "python3 scripts/export-copy.py --check",
     "dev": "npm --prefix engine/frontend run dev -- --host 127.0.0.1 --port 5196",
     "preview": "python3 tools/serve_game.py",
     "build": "node tools/build_current.mjs",

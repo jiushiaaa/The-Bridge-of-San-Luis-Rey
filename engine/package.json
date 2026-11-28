@@ -1,6 +1,6 @@
 {
-  "name": "圣路易斯雷大桥",
-  "version": "1.0.0",
+  "name": "断桥上的五个人",
+  "version": "1.0.4",
   "description": "基于柳柳《悉达多》完整开源工程改编的文学互动叙事。",
   "private": true,
   "scripts": {

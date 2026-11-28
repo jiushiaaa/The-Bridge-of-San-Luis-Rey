@@ -1,3 +1,4 @@
+import { bookStorage } from './bookStorage';
 // 集中式 store：GameState（入存档）+ UiState（瞬态），基于 useSyncExternalStore
 import { useEffect, useState, useSyncExternalStore } from 'react';
 import { saveGame } from './save';
@@ -113,9 +114,9 @@ export type EntryView = 'full' | 'compact';
 export const ENTRY_VIEWS: EntryView[] = ['full', 'compact'];
 const ENTRY_VIEW_KEY = 'baima:entryView';
 
-function loadEntryView(): EntryView {
+export function loadEntryView(): EntryView {
   try {
-    const v = localStorage.getItem(ENTRY_VIEW_KEY);
+    const v = bookStorage.getItem(ENTRY_VIEW_KEY);
     return v === 'compact' ? 'compact' : 'full';
   } catch {
     return 'full';
@@ -126,7 +127,7 @@ function loadEntryView(): EntryView {
 export function setEntryView(v: EntryView): void {
   setUi({ entryView: v });
   try {
-    localStorage.setItem(ENTRY_VIEW_KEY, v);
+    bookStorage.setItem(ENTRY_VIEW_KEY, v);
   } catch {
     /* ignore */
   }
@@ -161,7 +162,7 @@ export interface UiState {
   mobilePane: 'list' | 'detail';
   /** 竖版故事页目录半屏抽屉 */
   notesToc: boolean;
-  /** 词条库列表显示模式：full=完整（含简介）｜compact=精简（不显示简介，节省空间）。存 localStorage */
+  /** 词条库列表显示模式：full=完整（含简介）｜compact=精简（不显示简介，节省空间）。存 bookStorage */
   entryView: EntryView;
   timelineSel: string | null; // 时间轴上选中的卡
   tlDrag: string | null; // 时间轴上正在拖拽的卡（HTML5 DnD 期间非空，用于格子高亮与落点校验）

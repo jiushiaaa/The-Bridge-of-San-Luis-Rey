@@ -2688,7 +2688,7 @@
         },
         {
           "kind": "narration",
-          "text": "She began to look for a successor. Through wards, courtyards and corridors she hurried, inspecting face after face, disappointed by her own haste. At last she stopped beside the washing trough. A twelve-year-old girl was directing the others at their work while telling the miracles of Saint Rose of Lima with tremendous dramatic enthusiasm. That girl was [[NPC2]]."
+          "text": "She began to look for a successor. Through wards, courtyards and corridors she hurried, inspecting face after face, disappointed by her own haste. At last she stopped beside the washing trough. A twelve-year-old girl was directing the others at their work while telling the miracles of a local saint with tremendous dramatic enthusiasm. That girl was [[NPC2]]."
         },
         {
           "kind": "narration",
@@ -3450,7 +3450,7 @@
       "segments": [
         {
           "kind": "narration",
-          "text": "The {{e_archbishop|Archbishop of Lima}} heard that the twins spoke a language only they understood. He trimmed a quill and summoned them to his study. He had studied dialects and hoped to make an interesting project of these materials when he returned to his estate in Spain."
+          "text": "The {{e_archbishop|Archbishop}} heard that the twins spoke a language only they understood. He trimmed a quill and summoned them to his study. He had studied dialects and hoped to make an interesting project of these materials when he returned to his estate in Spain."
         },
         {
           "kind": "dialogue",
@@ -4706,7 +4706,7 @@
         },
         {
           "kind": "narration",
-          "text": "He wrote songs, bought her new clothes and taught her to judge the quality of her voice. She practised acting, imitation and the creation of a whole song's atmosphere through sound. He took her to the {{e_theatre|Lima’s theatre}} and required her to notice every gesture. Hard-working, quiet and attentive, she learned faster than his boldest hopes."
+          "text": "He wrote songs, bought her new clothes and taught her to judge the quality of her voice. She practised acting, imitation and the creation of a whole song's atmosphere through sound. He took her to the {{e_theatre|theatre}} and required her to notice every gesture. Hard-working, quiet and attentive, she learned faster than his boldest hopes."
         },
         {
           "kind": "narration",
@@ -5319,7 +5319,7 @@
         },
         {
           "kind": "monologue",
-          "text": "This {{e_villa|Camila’s villa}} once seemed a respectable destination. Now every person waiting outside my room makes me want to shut the door more tightly. Perhaps {{e_pio|Pio}} does not think that way. Perhaps he truly means to help. The moment he looks at me, I have already supplied his thoughts.",
+          "text": "This {{e_villa|villa}} once seemed a respectable destination. Now every person waiting outside my room makes me want to shut the door more tightly. Perhaps {{e_pio|Pio}} does not think that way. Perhaps he truly means to help. The moment he looks at me, I have already supplied his thoughts.",
           "slot": "NPC1"
         },
         {
@@ -5737,7 +5737,7 @@
         },
         {
           "kind": "monologue",
-          "text": "There is little luggage. Once it is packed, the table is empty again. I remain in this {{e_villa|Camila’s villa}}; no one need keep waiting at the door. Yet when I think of him sleeping in another room tonight, I still want to touch the bundle I have already given away.",
+          "text": "There is little luggage. Once it is packed, the table is empty again. I remain in this {{e_villa|villa}}; no one need keep waiting at the door. Yet when I think of him sleeping in another room tonight, I still want to touch the bundle I have already given away.",
           "slot": "NPC1"
         }
       ],

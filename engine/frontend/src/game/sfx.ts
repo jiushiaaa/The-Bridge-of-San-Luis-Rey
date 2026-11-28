@@ -1,3 +1,4 @@
+import { bookStorage } from './bookStorage';
 // 客户端 UI 音效单例：uisfx 用 Web Audio 合成，不拉外部音频，离线单文件也能播
 import { createUISFX, type CueName, type PlayingSFX, type UISFXPlayer } from 'uisfx';
 
@@ -48,9 +49,9 @@ export function getSfx(): UISFXPlayer | null {
       pack: PACK,
       volume: VOLUME,
       context: ownedContext,
-      preferences: { key: PREF_KEY },
+      preferences: { key: PREF_KEY, storage: bookStorage },
     });
-    // 包与主音量以代码为准，避免 localStorage 旧值卡住；开关仍走偏好持久化
+    // 包与主音量以代码为准，避免 bookStorage 旧值卡住；开关仍走偏好持久化
     player.setPack(PACK);
     player.setVolume(VOLUME);
   }

@@ -1,5 +1,4 @@
 // Root commands always build the inherited full Siddhartha engine.
-// The former independent game/ is retained for history, never used here.
 import { spawnSync } from 'node:child_process';
 import fs from 'node:fs';
 import path from 'node:path';

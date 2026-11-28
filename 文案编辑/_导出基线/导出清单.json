@@ -1,0 +1,52 @@
+{
+  "exported_at": "2026-11-23 16:28:45",
+  "source_commit": "1671d168b50b3fffa78a0a0912a742f41d2168d8",
+  "locale": "zh-CN",
+  "counts": {
+    "cards": 60,
+    "card_segments": 357,
+    "entries": 50,
+    "archive_pages": 51,
+    "archive_fields": 217,
+    "gate_questions": 17,
+    "recap_pages": 15,
+    "tracks": 32,
+    "ui_table_strings": 357,
+    "marked_records": 1488,
+    "chunks": 13
+  },
+  "sources": {
+    "engine/workspace/sanluisrey/final_game.json": "a16ef74dc60b8426c54b0a60ace0dbbf94c87f499c78c5e6826565e13e45c737",
+    "engine/frontend/src/i18n/ui/zh-CN.json": "4046ff9a706a2f805f8cfe3fc563c83eac5ffe12664dad2c280e7c689e259ea4",
+    "engine/workspace/sanluisrey/provenance.json": "e5762c0fec61682a73f5c08d7c4993d5a0efacced4525ba428961c3424a8b35b",
+    "engine/workspace/sanluisrey/i18n/glossary.json": "ff8ad6f0867158efc183bc0ab7458cc1258e359fb102c4ea2944bc113f592e8f",
+    "engine/frontend/src/game/logic.ts": "6b411e4d8a00d63bc774419b5f8b5994282091539f110462ad467fbf077d66d7",
+    "engine/frontend/src/game/data.ts": "5f7d76127fd25dc9675a6f6b75bbbf2bc16406288df281f21f13d6c0dbc1f73e",
+    "engine/frontend/src/screens/BridgeTitle.tsx": "d4edce25fb3e8e0d57f04b9205f4fd592d97fedd472d0b78abc431e65f19afc6",
+    "engine/frontend/src/components/SlotPicker.tsx": "7290de215516f867be4b822c46578d79ca8cac78b04342c57a09e003af6412f8",
+    "engine/frontend/src/i18n/locale.ts": "176c958f8ee131cf6f1cb4fc457966d784c287d5b4ba024358dbe8c8648c67d4",
+    "engine/frontend/index.html": "ea5fdbfb530720a44711ca20ad041eab2c6d186595b2286c7d590ea2a29ff89f"
+  },
+  "files": {
+    "作品完整文案.md": "82fe1fe84e5785e144da84375890055553a3d092731b679932f833a2c8f9d957",
+    "分批稿/00_作品信息与词条.md": "2032149b30183465c3aa48c3ae8be5d46eb0aa978d0494b07f9f0e20e2e6d5f9",
+    "分批稿/01_第1卷_上.md": "5724feb77c0048af3e11e7c9769f491d1d5e66004419c4d9d95679dd1677039b",
+    "分批稿/02_第1卷_下.md": "a2da9de7ef4b390cd02f8cd65a8ff73a11656ab59b45b321edacef97c2855030",
+    "分批稿/03_第2卷_上.md": "0fd2ca2e0dbe2cd1caed4c1371769ac9460c3f3fd5d40504ba82a79f4a3b6435",
+    "分批稿/04_第2卷_下.md": "e1b9a38721aa41749d78594599023fbb2b118513662f31270fef6215428dd40e",
+    "分批稿/05_第3卷_上.md": "bd11799ab683a9f0b49118a2e42dd09d85f6a8b6a9310335fa6c00a7d68b857d",
+    "分批稿/06_第3卷_下.md": "b5d3ead15abd3c73459775125d12a9a896882f55495edc456e07007e50fbfbb4",
+    "分批稿/07_尾声与落款.md": "457497ed57d83897294b13bc00278d837cb77b8731c9ff05277951f6f95d8fcb",
+    "分批稿/08_故事回顾.md": "79d215ae991f2757f8dc3e934c32af82d80db3cd59d497f1273b4e9aa238a106",
+    "分批稿/09_档案.md": "9ec3386c612c76c61aeeebe5108224d3e2aaf7300a579b51245f204aff62be0b",
+    "分批稿/10_时间轴与曲名.md": "2fead5a484ac0ac1040b00d68ea74d7b3b48c9067e03785cf26fd2d9732f0f1b",
+    "分批稿/11_界面与系统提示.md": "305d8f617b7f86c78a0e21e60e3ddc2d3c70dc953b548fdd1916094e10ba56d1",
+    "分批稿/12_数值与解锁条件.md": "ef8107eb70ec96b44b876f8ebc8618f1a43b1b9acff5729eb4d8a4f7f0a7a7d2",
+    "给Gemini的润色说明.md": "3db7da19e1b9fe381a0ef438801d9225cc1e6c1eaee68da21e657b9a20d0e239",
+    "给Gemini的回复_背景与第一轮任务.md": "c611ea8e691efb923da46672e03eec83881d7a3c9d4cdb5aeb86f59d1a2ab6ab",
+    "Gemini第一批_开场与侯爵夫人.md": "6a3355215784f8997ff5004f80bef57f7afc31e3e177355bd79b0f54522ebc63",
+    "Readme_文案说明.md": "90335f4f9c556fc773067ba388e9ffac1b6b57695c05c719b0720ea3ac38c185",
+    "剧情来源与改编方式.md": "17aa2409438950ca0929fc73d33b5874e1139c13b0444d568d36cdfb673a6cf4",
+    "导出核对结果.md": "5db609872db11f678909e84512f2f9c826105def0efb25c425c8ec9019ce9625"
+  }
+}

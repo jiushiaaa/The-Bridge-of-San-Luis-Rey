@@ -5,6 +5,7 @@ import { t as tr } from '../i18n';
 import {
   assetUrl,
   cardDef,
+  cardSpeakerName,
   cardsOfLevel,
   correctCell,
   data,
@@ -13,6 +14,7 @@ import {
   familiarMaxOf,
   FORM_META,
   GAME_ID,
+  slotLabel,
   slotTintClass,
   SLOT_TINT_COLORS,
   slotTintIndex,
@@ -56,10 +58,11 @@ function MsgRow({ seg, card }: { seg: CardSeg; card: CardDef }) {
   const AV = 48;
   let col: ReactNode = null;
   if (seg.kind === 'dialogue' && 'speakerEntry' in seg) {
+    const speakerName = cardSpeakerName(card.id, seg.speakerEntry);
     col = (
       <span className="speaker-col">
-        <Avatar entryId={seg.speakerEntry} size={AV} />
-        <span className="speaker-name known">{entryDef(seg.speakerEntry)?.name}</span>
+        <Avatar entryId={seg.speakerEntry} name={speakerName} size={AV} />
+        <span className="speaker-name known">{speakerName}</span>
       </span>
     );
   } else if (seg.kind === 'dialogue' && 'speaker' in seg) {
@@ -96,7 +99,7 @@ function MsgRow({ seg, card }: { seg: CardSeg; card: CardDef }) {
             size={AV}
             tintClass={tint || undefined}
           />
-          <span className={`speaker-name${tint ? ` ${tint}` : ''}`}>{slot}</span>
+          <span className={`speaker-name${tint ? ` ${tint}` : ''}`}>{slotLabel(slot)}</span>
         </span>
       );
     }
@@ -165,7 +168,7 @@ function BlankButton({ card, blank }: { card: CardDef; blank: BlankDef }) {
       <button className="blank-btn locked" data-slot={blank.slot} disabled>
         <span className="blank-btn-icon">{icon}</span>
         <span className="blank-btn-text">
-          {blank.slot}＝{entryDef(iconEid!)?.name} <Icon name="check" size={12} />
+          {slotLabel(blank.slot)}＝{entryDef(iconEid!)?.name} <Icon name="check" size={12} />
         </span>
       </button>
     );
@@ -187,7 +190,7 @@ function BlankButton({ card, blank }: { card: CardDef; blank: BlankDef }) {
     >
       <span className="blank-btn-icon">{icon}</span>
       <span className="blank-btn-text">
-        {draft ? entryDef(draft)?.name : `${blank.kind === 'place' ? tr('card.pickPlace') : blank.slot} ▾`}
+        {draft ? entryDef(draft)?.name : `${blank.kind === 'place' ? tr('card.pickPlace') : slotLabel(blank.slot)} ▾`}
       </span>
     </button>
   );
@@ -499,11 +502,17 @@ export default function CardChat({ cardId: forcedId, onGo }: { cardId?: string; 
         : tr('card.todo');
   const statusCls = placed ? ' placed' : cs.done ? ' done' : fillable ? ' can-fill' : '';
   const cgOn = !!(cs.done && card.cg); // 已补完且有 CG：作为主区背景常驻
+  const firstVoice = card.segments[0];
+  const monologueSlot = GAME_ID === 'slr' && cgOn && firstVoice?.kind === 'monologue'
+    && card.segments.every(seg => seg.kind === 'monologue' && seg.slot === firstVoice.slot)
+    ? firstVoice.slot : undefined;
+  const speakerBlank = monologueSlot ? card.blanks.find(blank => blank.slot === monologueSlot) : undefined;
+  const folioSpeaker = speakerBlank ? cs.slotDraft[speakerBlank.slot] ?? blankAnswers(speakerBlank)[0] : undefined;
   const sortable = cs.done && !placed; // 已补完未归位：顶栏给「待排序」入口（与列表状态章同功能）
 
   return (
-    <div className={`chat-wrap${GAME_ID === 'slr' ? ' slr-card' : ''}${cgOn ? ' has-cg' : ''}${cgOn && card.cgDark ? ' cg-dark' : ''}`}>
-      {cgOn ? (
+    <div className={`chat-wrap${folioSpeaker ? ' slr-folio' : ''}${GAME_ID === 'slr' ? ' slr-card' : ''}${cgOn ? ' has-cg' : ''}${cgOn && card.cgDark ? ' cg-dark' : ''}`}>
+      {cgOn && !folioSpeaker ? (
         <div className="chat-cg-bg">
           <img
             className="chat-cg-img"
@@ -538,7 +547,18 @@ export default function CardChat({ cardId: forcedId, onGo }: { cardId?: string; 
         )}
       </div>
       <div className="chat-body scroll-y">
-        {card.segments.slice(0, shown).map((seg, i) => {
+        {folioSpeaker ? (
+          <article className="folio-page">
+            <img className="folio-plate" src={assetUrl(card.cg!)} alt={card.title} />
+            <header className="folio-byline">
+              <Avatar entryId={folioSpeaker} size={32} />
+              <span>{entryDef(folioSpeaker)?.name}</span>
+            </header>
+            {card.segments.slice(0, shown).map((seg, i) => (
+              <p className="folio-paragraph msg" key={i}><RichText text={seg.text} cardId={card.id} /></p>
+            ))}
+          </article>
+        ) : card.segments.slice(0, shown).map((seg, i) => {
           if (seg.kind === 'narration') {
             return (
               <div className="msg msg-narr" key={i}>
@@ -561,7 +581,7 @@ export default function CardChat({ cardId: forcedId, onGo }: { cardId?: string; 
               <div className="blank-sheet-head">
                 <span className="blank-sheet-title">
                   {tr('card.pickSlot', {
-                    slot: sheetBlank.slot,
+                    slot: slotLabel(sheetBlank.slot),
                     kind: sheetBlank.kind === 'person' ? tr('card.pickKindPerson') : tr('card.pickKindPlace'),
                   })}
                 </span>
@@ -613,7 +633,7 @@ export default function CardChat({ cardId: forcedId, onGo }: { cardId?: string; 
       {card.cg && cgAnim !== 'idle' ? (
         <div
           className={`cg-cover${cgAnim === 'reveal' ? ' out' : ' in'}`}
-          style={{ backgroundImage: `url(${assetUrl(card.cg)})` }}
+          style={{ backgroundImage: `url(${assetUrl(card.cg)})${GAME_ID === 'slr' ? ', var(--stock)' : ''}` }}
         />
       ) : null}
     </div>

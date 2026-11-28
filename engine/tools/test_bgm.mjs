@@ -13,6 +13,8 @@ const { outputFiles } = await build({
   entryPoints: [path.join(root, 'frontend/src/game/bgm.ts')], bundle: true,
   platform: 'node', format: 'cjs', write: false,
   plugins: [{ name: 'player-unit-dependencies', setup(b) {
+    b.onResolve({ filter: /bookStorage$/ }, () => ({ path: 'storage', namespace: 'memory' }));
+    b.onLoad({ filter: /.*/, namespace: 'memory' }, () => ({ contents: 'export const bookStorage=globalThis.localStorage;' }));
     b.onResolve({ filter: /^(react|\.\/data|\.\/store|\.\.\/i18n)$/ }, a => ({ path: a.path, namespace: 'unit' }));
     b.onLoad({ filter: /.*/, namespace: 'unit' }, a => ({ contents: {
       react: 'export const useSyncExternalStore=(_,get)=>get();',

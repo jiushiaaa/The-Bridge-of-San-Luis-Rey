@@ -1,7 +1,7 @@
 // 档案页签：左词条列表（按人物/地点/物品/概念分组）+ 右档案卡
-import { useEffect } from 'react';
+import { useEffect, useState, type ReactNode } from 'react';
 import { t } from '../i18n';
-import { assetUrl, data, entryDef, familiarMaxOf, TYPE_LABEL, TYPE_ORDER } from '../game/data';
+import { assetUrl, data, entryDef, familiarMaxOf, GAME_ID, TYPE_LABEL, TYPE_ORDER } from '../game/data';
 import {
   analyzeEntry,
   analyzeState,
@@ -193,11 +193,15 @@ export default function Archive() {
           </div>
         ))}
       </div>
-      <div className={`arc-detail scroll-y is-${def.type}`}>
+      <div className={`arc-detail scroll-y is-${def.type}`} data-archive-entry={focus}>
         {def.type === 'person' ? (
           <>
-            {washImg}
+            {GAME_ID !== 'slr' && washImg}
             <div className="arc-dossier">
+              {GAME_ID === 'slr' && focus !== 'e_maria' && (
+                <img key={focus} className="dossier-vignette" alt="" aria-hidden="true"
+                  src={assetUrl(`slr-assets/dossiers/${focus}.webp`)} />
+              )}
               <div className="arc-dossier-tab">
                 <span className="arc-dossier-kicker">{t('archive.personFile')}</span>
                 <span className="arc-dossier-tab-name">{def.name}</span>
@@ -209,18 +213,10 @@ export default function Archive() {
             </div>
           </>
         ) : placeImg ? (
-          <div className="arc-place-stage">
-            <img
-              className="arc-place-bg"
-              src={assetUrl(placeImg)}
-              alt=""
-              onError={(ev) => ((ev.target as HTMLImageElement).style.display = 'none')}
-            />
-            <div className="arc-place-panel">
-              {heroMeta}
-              {pageList}
-            </div>
-          </div>
+          <PlaceStage key={focus} src={assetUrl(placeImg)} name={def.name}>
+            {heroMeta}
+            {pageList}
+          </PlaceStage>
         ) : (
           <>
             {washImg}
@@ -246,6 +242,26 @@ export default function Archive() {
             </div>
           </>
         )}
+      </div>
+    </div>
+  );
+}
+
+function PlaceStage({ src, name, children }: { src: string; name: string; children: ReactNode }) {
+  const [artOnly, setArtOnly] = useState(false);
+  const bridge = GAME_ID === 'slr';
+  return (
+    <div className={`arc-place-stage${bridge ? ' slr-place' : ''}`}>
+      <img className="arc-place-bg" src={src} alt={name} />
+      {bridge && (
+        <button type="button" className="slr-art-toggle" aria-expanded={!artOnly}
+          aria-controls="slr-place-details" onClick={() => setArtOnly(!artOnly)}>
+          <Icon name={artOnly ? 'book' : 'image'} size={16} />
+          {t(artOnly ? 'archive.backToDossier' : 'archive.viewArtwork')}
+        </button>
+      )}
+      <div className="arc-place-panel" id={bridge ? 'slr-place-details' : undefined} hidden={artOnly}>
+        {children}
       </div>
     </div>
   );

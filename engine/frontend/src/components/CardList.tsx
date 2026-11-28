@@ -1,7 +1,7 @@
 // 情节卡列表：待补全 > 已补完 > 已归位；前两类按最后调整时间从近到远；已归位按时间轴坐标
 // 卡片三行：形态字标 + 标题行（补完前模糊真名，补完后真名 + 状态章）+ 内容摘录两行 + 槽位行（填空头像）/ 归位坐标行
 import { t } from '../i18n';
-import { cardsOfLevel, entryDef, plainText } from '../game/data';
+import { cardsOfLevel, entryDef, plainText, slotLabel } from '../game/data';
 import { cardFillable, gotoTimeline, isEasy, selectCard } from '../game/logic';
 import { useGame } from '../game/store';
 import type { CardDef } from '../game/types';
@@ -77,7 +77,7 @@ export function SlotRow({ card, size = 28, personOnly = false }: { card: CardDef
           );
         }
         return (
-          <span key={b.slot} className="card-slot empty" title={t('card.pendingSlot', { slot: b.slot })}>
+          <span key={b.slot} className="card-slot empty" title={t('card.pendingSlot', { slot: slotLabel(b.slot) })}>
             ？
           </span>
         );

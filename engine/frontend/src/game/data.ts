@@ -22,6 +22,7 @@ import type {
   RecapDef,
   TimelineDef,
 } from './types';
+import { cardLabels } from '../../../workspace/sanluisrey/i18n/glossary.json';
 import rawSlr from '../../../workspace/sanluisrey/final_game.json?raw';
 import rawSlrEn from '../../../workspace/sanluisrey/i18n/en/final_game.json?raw';
 
@@ -113,6 +114,14 @@ const name2id = new Map<string, string>(Object.entries(data.entries).map(([id, e
 
 export const cardDef = (id: string): CardDef | undefined => cardMap.get(id);
 export const entryDef = (id: string): EntryDef | undefined => data.entries[id];
+
+// A place in a speaker's formal name can itself be the unsolved location.
+const slrCardLabels: Record<string, Record<string, Partial<Record<Locale, string>>>> = cardLabels;
+export function cardSpeakerName(cardId: string, entryId: string): string | undefined {
+  const label = GAME_ID === 'slr' ? slrCardLabels[cardId]?.[entryId]?.[getLocale()] : undefined;
+  return label ?? entryDef(entryId)?.name;
+}
+
 export const cardsOfLevel = (lv: number): CardDef[] => data.cards.filter((c) => c.level === lv);
 export const timelineOf = (lv: number): TimelineDef => data.timelines[String(lv)];
 export const entryName2id = (name: string): string | undefined => name2id.get(name);
@@ -228,9 +237,15 @@ export function correctCell(card: CardDef): { row: number; col: number } {
   return { row: card.row, col: col >= 0 ? col : 0 };
 }
 
+export function slotLabel(slot: string): string {
+  const match = /^NPC([1-9])$/.exec(slot);
+  if (GAME_ID !== 'slr' || getLocale() !== 'zh-CN' || !match) return slot;
+  return '人物' + '一二三四五六七八九'[Number(match[1]) - 1];
+}
+
 /** 去除内联标记后的纯文本（用于摘要） */
 export function plainText(text: string): string {
-  return text.replace(/\{\{e_[a-z0-9_]+\|([^}]*)\}\}/g, '$1').replace(/\[\[(NPC\d)\]\]/g, '$1');
+  return text.replace(/\{\{e_[a-z0-9_]+\|([^}]*)\}\}/g, '$1').replace(/\[\[(NPC\d)\]\]/g, (_, slot: string) => slotLabel(slot));
 }
 
 /** 卷名：约定取 levelIntro 首段旁白（如「第一卷 · 弃家求道」） */

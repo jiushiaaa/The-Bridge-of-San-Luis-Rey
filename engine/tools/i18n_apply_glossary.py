@@ -25,6 +25,14 @@ def dump_json(p: Path, data) -> None:
     p.write_text(json.dumps(data, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
 
 
+def card_names(gloss, names, card_id, loc):
+    names = names.copy()
+    for eid, forms in gloss.get("cardLabels", {}).get(card_id, {}).items():
+        if loc in forms:
+            names[eid] = forms[loc]
+    return names
+
+
 def patch_text(text: str, names: dict[str, str]) -> str:
     def repl(m: re.Match[str]) -> str:
         eid = m.group(1)
@@ -105,9 +113,10 @@ def localize(data, zh, gloss, loc: str) -> None:
         except ValueError:
             card["col"] = plot
         restore_blank_keys(card.get("blanks"), z.get("blanks"))
+        labels = card_names(gloss, names, card["id"], loc)
         for seg in card.get("segments", []):
             if "text" in seg:
-                seg["text"] = patch_text(seg["text"], names)
+                seg["text"] = patch_text(seg["text"], labels)
 
     for zg, pg in zip(zh.get("gates", []), data.get("gates", [])):
         restore_blank_keys(pg.get("blanks"), zg.get("blanks"))
